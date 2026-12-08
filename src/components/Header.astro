@@ -1,0 +1,101 @@
+---
+import { SITE } from '../data/site';
+import { waGeneralUrl } from '../utils/whatsapp';
+
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+
+const navItems = [
+  { label: 'Beranda', href: '/' },
+  { label: 'Katalog Produk', href: '/produk/' },
+  { label: 'Jasa Pemasangan', href: '/jasa-pemasangan/' },
+  { label: 'Estimasi Roll', href: '/#kalkulator' },
+];
+
+const waHeader = waGeneralUrl('header');
+---
+
+<header class="sticky top-0 z-40 bg-hdpe-deep/95 backdrop-blur-sm border-b border-white/10 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+    <a href="/" class="flex items-baseline gap-1 font-display font-bold text-lg sm:text-xl tracking-tight text-white">
+      <span>MEMBRANUSANTARA</span>
+      <span class="w-1.5 h-1.5 rounded-sm bg-copper inline-block" aria-hidden="true"></span>
+    </a>
+
+    <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-7 text-sm font-medium">
+      {navItems.map((item) => {
+        const active =
+          item.href === '/'
+            ? currentPath === '/'
+            : !item.href.includes('#') && currentPath.startsWith(item.href);
+        return (
+          <a
+            href={item.href}
+            aria-current={active ? 'page' : undefined}
+            class:list={[
+              'transition-colors py-1',
+              active ? 'text-white border-b-2 border-copper font-semibold' : 'text-zinc-300 hover:text-white',
+            ]}
+          >
+            {item.label}
+          </a>
+        );
+      })}
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <a
+        href={waHeader}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-copper hover:bg-copper-hover text-white text-xs sm:text-sm font-semibold transition-colors"
+      >
+        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2z"/>
+        </svg>
+        <span class="hidden sm:inline">{SITE.phoneDisplay}</span>
+        <span class="sm:hidden">WhatsApp</span>
+      </a>
+
+      <button
+        type="button"
+        id="mobile-menu-btn"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        class="md:hidden w-10 h-10 inline-flex items-center justify-center rounded-md border border-white/15 text-zinc-200 hover:text-white"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobile-nav" class="hidden md:hidden border-t border-white/10 bg-hdpe-deep px-4 py-3 space-y-1">
+    {navItems.map((item) => (
+      <a
+        href={item.href}
+        class="block px-3 py-2.5 rounded-md text-sm font-medium text-zinc-200 hover:bg-white/5 hover:text-white"
+      >
+        {item.label}
+      </a>
+    ))}
+  </div>
+</header>
+
+<script is:inline>
+  (() => {
+    const btn = document.getElementById('mobile-menu-btn');
+    const nav = document.getElementById('mobile-nav');
+    if (!btn || !nav) return;
+    btn.addEventListener('click', () => {
+      const open = !nav.classList.contains('hidden');
+      nav.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', String(!open));
+    });
+  })();
+</script>

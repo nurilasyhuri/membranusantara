@@ -1,0 +1,163 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PRODUCTS, type GeosyntheticProduct } from '../../data/products';
+import { waProductUrl } from '../../utils/whatsapp';
+import { getProductSchema, getBreadcrumbSchema } from '../../utils/seo';
+
+export function getStaticPaths() {
+  return PRODUCTS.map((product) => ({
+    params: { slug: product.slug },
+    props: { product },
+  }));
+}
+
+interface Props {
+  product: GeosyntheticProduct;
+}
+
+const { product } = Astro.props;
+const related = PRODUCTS.filter((p) => p.slug !== product.slug).slice(0, 3);
+
+const jsonLd = [
+  getProductSchema(product),
+  getBreadcrumbSchema([
+    { name: 'Beranda', path: '/' },
+    { name: 'Katalog Produk', path: '/produk/' },
+    { name: product.shortName, path: `/produk/${product.slug}/` },
+  ]),
+];
+---
+
+<BaseLayout
+  title={product.seoTitle}
+  description={product.seoDescription}
+  keywords={product.keywords}
+  jsonLd={jsonLd}
+>
+  <section class="bg-hdpe text-white py-12 sm:py-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+      <nav aria-label="Breadcrumb" class="text-xs text-zinc-400 flex flex-wrap items-center gap-2">
+        <a href="/" class="hover:text-white">Beranda</a>
+        <span>/</span>
+        <a href="/produk/" class="hover:text-white">Katalog Produk</a>
+        <span>/</span>
+        <span class="text-white">{product.shortName}</span>
+      </nav>
+
+      <div class="font-mono text-xs uppercase tracking-wider text-amber-400">
+        {product.category} • {product.specRange}
+      </div>
+
+      <h1 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">
+        {product.name}
+      </h1>
+
+      <p class="text-zinc-300 text-base sm:text-lg max-w-3xl leading-relaxed">
+        {product.description}
+      </p>
+
+      <div class="flex flex-wrap items-center gap-3 pt-2">
+        <a
+          href={waProductUrl(product.name, product.specRange)}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-copper hover:bg-copper-hover text-white font-semibold text-sm transition-colors"
+        >
+          <span>Minta Harga &amp; Stok via WhatsApp</span>
+        </a>
+        <a
+          href="/jasa-pemasangan/"
+          class="inline-flex items-center gap-2 px-5 py-3 rounded-md border border-white/20 hover:bg-white/10 text-white font-semibold text-sm transition-colors"
+        >
+          <span>Lihat Jasa Pemasangan</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <!-- Ringkasan Teknis -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="bg-surface border border-line rounded-lg p-5">
+          <div class="text-xs font-mono uppercase text-ink-muted">Rentang Spesifikasi</div>
+          <div class="font-mono font-bold text-ink mt-1">{product.specRange}</div>
+        </div>
+        <div class="bg-surface border border-line rounded-lg p-5">
+          <div class="text-xs font-mono uppercase text-ink-muted">Dimensi Roll / Unit</div>
+          <div class="font-mono font-bold text-ink mt-1">{product.rollSize}</div>
+        </div>
+        <div class="bg-surface border border-line rounded-lg p-5">
+          <div class="text-xs font-mono uppercase text-ink-muted">Bahan Baku</div>
+          <div class="font-semibold text-sm text-ink mt-1">{product.material}</div>
+        </div>
+      </div>
+
+      <!-- Tabel Varian -->
+      <div class="space-y-4">
+        <h2 class="text-2xl font-bold text-ink">Pilihan Varian &amp; Rekomendasi Pemakaian</h2>
+        <div class="overflow-x-auto bg-surface border border-line rounded-lg">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="bg-hdpe text-white">
+                <th class="p-4 font-semibold">Varian / Ketebalan</th>
+                <th class="p-4 font-semibold">Peruntukan Proyek</th>
+                <th class="p-4 font-semibold">Kemasan Standar</th>
+                <th class="p-4 font-semibold">Penawaran</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-line">
+              {product.variants.map((v) => (
+                <tr>
+                  <td class="p-4 font-mono font-semibold text-ink">{v.label}</td>
+                  <td class="p-4 text-ink-soft">{v.usage}</td>
+                  <td class="p-4 font-mono text-ink-soft">{v.roll}</td>
+                  <td class="p-4">
+                    <a
+                      href={waProductUrl(product.name, v.label)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-copper hover:text-copper-hover font-semibold whitespace-nowrap"
+                    >
+                      Tanya WA &rarr;
+                    </a>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Aplikasi Lapangan -->
+      <div class="space-y-4">
+        <h2 class="text-2xl font-bold text-ink">Aplikasi Utama di Lapangan</h2>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm sm:text-base text-ink-soft">
+          {product.applications.map((app) => (
+            <li class="bg-surface border border-line rounded-md p-4 flex items-start gap-2.5">
+              <span class="text-copper font-bold">&#10003;</span>
+              <span>{app}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <!-- Produk Terkait -->
+      <div class="pt-8 border-t border-line space-y-4">
+        <h2 class="text-xl font-bold text-ink">Material Geosintetik Lainnya</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          {related.map((item) => (
+            <a
+              href={`/produk/${item.slug}/`}
+              class="bg-surface border border-line hover:border-copper rounded-lg p-5 space-y-1.5 transition-colors"
+            >
+              <div class="font-mono text-xs text-copper">{item.specRange}</div>
+              <div class="font-bold text-ink">{item.shortName}</div>
+              <p class="text-xs text-ink-soft line-clamp-2">{item.summary}</p>
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

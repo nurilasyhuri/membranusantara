@@ -1,0 +1,431 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GeosyntheticDiagram from '../components/GeosyntheticDiagram.astro';
+import { PRODUCTS } from '../data/products';
+import { INSTALLATION_SERVICES, HOME_FAQS } from '../data/services';
+import { SITE } from '../data/site';
+import { waGeneralUrl, waProductUrl, waServiceUrl } from '../utils/whatsapp';
+import { getOrganizationSchema, getWebsiteSchema, getFaqSchema } from '../utils/seo';
+
+const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_FAQS)];
+---
+
+<BaseLayout
+  title="Jual Geomembrane HDPE, Geotextile & Jasa Pasang - Membranusantara"
+  description="Jual geomembrane HDPE 0,3–2,0 mm, geotextile non-woven & woven, geobag, geogrid, geocell, serta jasa pemasangan & welding ke seluruh Indonesia."
+  jsonLd={jsonLd}
+>
+  <!-- Hero Band (Dark HDPE Graphite) -->
+  <section class="bg-hdpe text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="font-mono text-xs uppercase tracking-wider text-amber-400">
+          Supplier Material Geosintetik &amp; Jasa Pemasangan Nasional
+        </div>
+
+        <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight leading-[1.12] text-white">
+          Jual Geomembrane HDPE, Geotextile &amp; Jasa Pemasangan Lapangan
+        </h1>
+
+        <p class="text-base sm:text-lg text-zinc-300 max-w-2xl leading-relaxed">
+          <strong>Membranusantara</strong> menyediakan pengadaan roll material geosintetik lengkap hingga jasa pemasangan dan <em>hot-wedge welding</em> untuk tambak udang, tunnel garam, embung, kolam IPAL/TPA, serta perkuatan jalan dan lereng di seluruh Indonesia.
+        </p>
+
+        <div class="grid grid-cols-3 gap-2.5 sm:gap-3 max-w-xl pt-1">
+          <div class="bg-white/5 border border-white/10 rounded-md p-2.5 sm:p-3.5">
+            <div class="text-[10px] sm:text-[11px] uppercase tracking-normal sm:tracking-wider text-zinc-400">Geomembrane</div>
+            <div class="font-mono font-bold text-xs sm:text-base text-white mt-0.5">0,3 – 2,0 mm</div>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-md p-2.5 sm:p-3.5">
+            <div class="text-[10px] sm:text-[11px] uppercase tracking-normal sm:tracking-wider text-zinc-400">Geotextile</div>
+            <div class="font-mono font-bold text-xs sm:text-base text-white mt-0.5">150 – 600 gsm</div>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-md p-2.5 sm:p-3.5">
+            <div class="text-[10px] sm:text-[11px] uppercase tracking-normal sm:tracking-wider text-zinc-400">Sambungan</div>
+            <div class="font-mono font-bold text-xs sm:text-base text-white mt-0.5">Hot Wedge</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <a
+            href={waGeneralUrl('hero-cta')}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 px-6 py-3.5 rounded-md bg-copper hover:bg-copper-hover text-white font-semibold text-sm transition-colors"
+          >
+            <span>Minta Penawaran via WhatsApp ({SITE.phoneDisplay})</span>
+          </a>
+          <a
+            href="#kalkulator"
+            class="inline-flex items-center gap-2 px-6 py-3.5 rounded-md border border-white/20 hover:bg-white/10 text-white font-semibold text-sm transition-colors"
+          >
+            <span>Hitung Kebutuhan Roll</span>
+            <span aria-hidden="true">&darr;</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="rounded-lg overflow-hidden border border-white/15 bg-hdpe-deep">
+          <img
+            src="/images/geomembrane-field.webp"
+            alt="Aplikasi Geomembrane HDPE hitam pada proyek meja kristalisasi garam dan kolam kedap air Membranusantara"
+            width="1046"
+            height="653"
+            class="w-full h-auto object-cover"
+            loading="eager"
+            decoding="async"
+          />
+          <div class="px-4 py-3 flex items-center justify-between text-xs font-mono text-zinc-300 border-t border-white/10">
+            <span>APLIKASI LINER HDPE LAPANGAN</span>
+            <span class="text-amber-400">READY ROLL &amp; PASANG</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AEO Answer-First Summary Band -->
+  <section class="bg-muted py-12 border-b border-line">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-5 space-y-2">
+        <div class="font-mono text-xs uppercase tracking-wider text-copper font-semibold">
+          Panduan Cepat Pemilihan Material
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">
+          Geomembrane HDPE vs Geotextile: Mana yang Anda Butuhkan?
+        </h2>
+      </div>
+      <div class="lg:col-span-7 space-y-3 text-ink-soft text-base leading-relaxed">
+        <p>
+          <strong>Geomembrane HDPE</strong> adalah lembaran <strong>kedap air</strong> (<em>impermeable</em>) untuk menahan air atau cairan limbah agar tidak merembes ke tanah—dipakai pada tambak udang, meja tunnel garam, embung, waduk, kolam IPAL, dan landfill TPA.
+        </p>
+        <p>
+          <strong>Geotextile</strong> (Non-Woven &amp; Woven) adalah lembaran <strong>meloloskan air</strong> (<em>permeable</em>) untuk filtrasi, separasi tanah lunak, perkuatan jalan proyek, curing beton, serta bantalan pelindung (<em>cushion</em>) di bawah geomembrane agar tidak sobek tertusuk batu tajam.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Katalog 8 Produk Geosintetik -->
+  <section class="py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="space-y-2 max-w-2xl">
+          <div class="font-mono text-xs uppercase tracking-wider text-copper font-semibold">
+            Pengadaan Material Roll &amp; Panel
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-bold tracking-tight text-ink">
+            Katalog Geosintetik Lengkap
+          </h2>
+          <p class="text-ink-soft">
+            Tersedia pengiriman eceran per roll maupun pengadaan proyek skala besar ke seluruh pelabuhan dan kota di Indonesia.
+          </p>
+        </div>
+        <a href="/produk/" class="text-sm font-semibold text-copper hover:text-copper-hover inline-flex items-center gap-1">
+          <span>Lihat semua spesifikasi produk</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        {PRODUCTS.map((product) => (
+          <article class="bg-surface border border-line rounded-lg p-6 flex flex-col justify-between gap-5 hover:border-ink/40 transition-colors">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <span class="font-mono font-semibold text-copper">{product.category}</span>
+              </div>
+              <h3 class="text-lg font-bold text-ink leading-snug">
+                <a href={`/produk/${product.slug}/`} class="hover:text-copper transition-colors">
+                  {product.shortName}
+                </a>
+              </h3>
+              <p class="text-sm text-ink-soft leading-relaxed">{product.summary}</p>
+              <dl class="pt-2 border-t border-line/70 space-y-1 text-xs">
+                <div class="flex justify-between gap-2">
+                  <dt class="text-ink-muted">Spek:</dt>
+                  <dd class="font-mono font-semibold text-ink text-right">{product.specRange}</dd>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <dt class="text-ink-muted">Kemasan:</dt>
+                  <dd class="font-mono text-ink text-right">{product.rollSize}</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="flex items-center justify-between gap-3 pt-3 border-t border-line/70 text-xs font-semibold">
+              <a href={`/produk/${product.slug}/`} class="text-ink hover:text-copper transition-colors">
+                Detail &amp; Varian &rarr;
+              </a>
+              <a
+                href={waProductUrl(product.name, product.specRange)}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-copper hover:text-copper-hover"
+              >
+                Tanya Harga
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Jasa Pemasangan & Welding Lapangan (Dark Band Contrast) -->
+  <section class="bg-hdpe text-white py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6 space-y-4">
+          <div class="font-mono text-xs uppercase tracking-wider text-amber-400">
+            Layanan Instalasi &amp; Welding Lapangan
+          </div>
+          <h2 class="text-2xl sm:text-4xl font-bold tracking-tight text-white">
+            Dari Pengadaan Roll Hingga Pemasangan Terima Beres
+          </h2>
+          <p class="text-zinc-300 leading-relaxed">
+            Kualitas liner kedap air ditentukan oleh kekuatan sambungannya. Tim aplikator Membranusantara membawa mesin <strong>Hot Wedge Welder</strong> (double-track) dan <strong>Extrusion Welder</strong> langsung ke lokasi proyek beserta prosedur pengujian kebocoran.
+          </p>
+          <div class="pt-2">
+            <a
+              href="/jasa-pemasangan/"
+              class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-copper hover:bg-copper-hover text-white text-sm font-semibold transition-colors"
+            >
+              <span>Pelajari SOP Pemasangan &amp; Welding</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <GeosyntheticDiagram />
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        {INSTALLATION_SERVICES.map((svc, idx) => (
+          <div class="bg-white/5 border border-white/10 rounded-lg p-6 space-y-3 flex flex-col justify-between">
+            <div class="space-y-2.5">
+              <div class="font-mono text-xs text-amber-400">0{idx + 1} / {svc.recommendedMaterial}</div>
+              <h3 class="text-xl font-bold text-white">{svc.title}</h3>
+              <p class="text-sm text-zinc-300 leading-relaxed">{svc.summary}</p>
+              <p class="text-xs font-mono text-zinc-400 pt-1">Metode: {svc.weldingMethod}</p>
+            </div>
+            <div class="pt-3 border-t border-white/10">
+              <a
+                href={waServiceUrl(svc.title)}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs font-semibold text-amber-400 hover:text-amber-300 inline-flex items-center gap-1"
+              >
+                <span>Konsultasi proyek ini via WA &rarr;</span>
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Kalkulator Estimasi Kebutuhan Material (Zero-Framework Vanilla JS) -->
+  <section id="kalkulator" class="py-16 sm:py-20 bg-muted border-b border-line scroll-mt-20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <div class="space-y-2 max-w-2xl">
+        <div class="font-mono text-xs uppercase tracking-wider text-copper font-semibold">
+          Simulasi Cepat Kebutuhan Lapangan
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">
+          Kalkulator Estimasi Luas &amp; Jumlah Roll Geosintetik
+        </h2>
+        <p class="text-ink-soft text-sm sm:text-base">
+          Hitung estimasi luas bersih ditambah toleransi sambungan overlapping &amp; parit angkur (±12%) sebelum meminta penawaran harga ke tim kami.
+        </p>
+      </div>
+
+      <div class="bg-surface border border-line rounded-lg p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-7 space-y-5">
+          <div>
+            <label for="calc-material" class="block text-xs font-bold uppercase tracking-wider text-ink-muted mb-2">
+              Jenis Material
+            </label>
+            <select
+              id="calc-material"
+              class="w-full px-3.5 py-2.5 rounded-md border border-line bg-canvas text-ink text-base font-medium focus:outline-none focus:border-copper"
+            >
+              <option value="Geomembrane HDPE 0,5 mm|700">Geomembrane HDPE 0,5 mm (Roll 7×100 m = 700 m²)</option>
+              <option value="Geomembrane HDPE 0,75 mm|700">Geomembrane HDPE 0,75 mm (Roll 7×100 m = 700 m²)</option>
+              <option value="Geomembrane HDPE 1,0 mm|700">Geomembrane HDPE 1,0 mm (Roll 7×100 m = 700 m²)</option>
+              <option value="Geomembrane HDPE 1,5 mm|700">Geomembrane HDPE 1,5 mm (Roll 7×100 m = 700 m²)</option>
+              <option value="Geotextile Non-Woven 200 gsm|400">Geotextile Non-Woven 200 gsm (Roll 4×100 m = 400 m²)</option>
+              <option value="Geotextile Non-Woven 300 gsm|400">Geotextile Non-Woven 300 gsm (Roll 4×100 m = 400 m²)</option>
+              <option value="Geotextile Woven 200 gsm|800">Geotextile Woven 200 gsm (Roll 4×200 m = 800 m²)</option>
+            </select>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label for="calc-length" class="block text-xs font-bold uppercase tracking-wider text-ink-muted mb-2">
+                Panjang Area (m)
+              </label>
+              <input
+                id="calc-length"
+                type="number"
+                min="1"
+                value="30"
+                class="w-full px-3.5 py-2.5 rounded-md border border-line bg-canvas text-ink font-mono text-base focus:outline-none focus:border-copper"
+              />
+            </div>
+            <div>
+              <label for="calc-width" class="block text-xs font-bold uppercase tracking-wider text-ink-muted mb-2">
+                Lebar Area (m)
+              </label>
+              <input
+                id="calc-width"
+                type="number"
+                min="1"
+                value="20"
+                class="w-full px-3.5 py-2.5 rounded-md border border-line bg-canvas text-ink font-mono text-base focus:outline-none focus:border-copper"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="calc-service" class="block text-xs font-bold uppercase tracking-wider text-ink-muted mb-2">
+              Kebutuhan Layanan
+            </label>
+            <select
+              id="calc-service"
+              class="w-full px-3.5 py-2.5 rounded-md border border-line bg-canvas text-ink text-base font-medium focus:outline-none focus:border-copper"
+            >
+              <option value="Material + Jasa Pemasangan & Welding">Material + Jasa Pemasangan &amp; Welding</option>
+              <option value="Pembelian Material Roll Saja">Pembelian Material Roll Saja</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-hdpe text-white rounded-md p-6 flex flex-col justify-between gap-6">
+          <div class="space-y-4">
+            <div class="font-mono text-xs uppercase tracking-wider text-amber-400">Hasil Estimasi</div>
+            <dl class="space-y-3 text-sm">
+              <div class="flex justify-between border-b border-white/10 pb-2">
+                <dt class="text-zinc-400">Luas Bersih</dt>
+                <dd id="res-net" class="font-mono font-bold text-white">600 m²</dd>
+              </div>
+              <div class="flex justify-between border-b border-white/10 pb-2">
+                <dt class="text-zinc-400">Estimasi + Overlap 12%</dt>
+                <dd id="res-gross" class="font-mono font-bold text-amber-400">672 m²</dd>
+              </div>
+              <div class="flex justify-between">
+                <dt class="text-zinc-400">Kebutuhan Roll Penuh</dt>
+                <dd id="res-rolls" class="font-mono font-bold text-white">1 roll</dd>
+              </div>
+            </dl>
+          </div>
+
+          <a
+            id="res-wa"
+            href={waGeneralUrl('kalkulator-estimasi')}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-copper hover:bg-copper-hover text-white font-semibold text-sm transition-colors"
+          >
+            <span>Kirim Estimasi ke WhatsApp &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SEO + AEO -->
+  <section class="py-16 sm:py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <div class="space-y-2">
+        <div class="font-mono text-xs uppercase tracking-wider text-copper font-semibold">
+          Tanya Jawab Teknis (FAQ)
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-ink">
+          Pertanyaan Umum Tentang Geomembrane, Geotextile &amp; Pemasangan
+        </h2>
+      </div>
+
+      <div class="space-y-3">
+        {HOME_FAQS.map((faq, idx) => (
+          <details class="group bg-surface border border-line rounded-lg overflow-hidden open:border-ink/40">
+            <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer select-none list-none font-bold text-base text-ink group-hover:text-copper transition-colors">
+              <span class="flex items-center gap-3">
+                <span class="font-mono text-xs text-copper">0{idx + 1}.</span>
+                <span>{faq.question}</span>
+              </span>
+              <span class="text-ink-muted group-open:rotate-180 transition-transform shrink-0" aria-hidden="true">▾</span>
+            </summary>
+            <div class="px-5 pb-5 pt-1 text-sm sm:text-base text-ink-soft leading-relaxed border-t border-line/60">
+              {faq.answer}
+            </div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="bg-copper text-white py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <div class="space-y-2 max-w-2xl">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight">
+          Butuh Penawaran Harga Material atau Jasa Pemasangan?
+        </h2>
+        <p class="text-sm sm:text-base text-orange-100">
+          Kirimkan ukuran lahan, jenis proyek (tambak, embung, IPAL, jalan, atau lereng), dan lokasi Anda. Tim Membranusantara siap menyusun penawaran transparan.
+        </p>
+      </div>
+      <a
+        href={waGeneralUrl('bottom-cta')}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="shrink-0 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-md bg-hdpe-deep hover:bg-black text-white font-semibold text-sm transition-colors"
+      >
+        <span>Chat WhatsApp {SITE.phoneDisplay} &rarr;</span>
+      </a>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline define:vars={{ waRaw: SITE.whatsappRaw }}>
+  (() => {
+    const matEl = document.getElementById('calc-material');
+    const lenEl = document.getElementById('calc-length');
+    const widEl = document.getElementById('calc-width');
+    const svcEl = document.getElementById('calc-service');
+    const netEl = document.getElementById('res-net');
+    const grossEl = document.getElementById('res-gross');
+    const rollsEl = document.getElementById('res-rolls');
+    const waEl = document.getElementById('res-wa');
+
+    if (!matEl || !lenEl || !widEl || !svcEl || !netEl || !grossEl || !rollsEl || !waEl) return;
+
+    function update() {
+      const [label, rollAreaStr] = matEl.value.split('|');
+      const rollArea = Number(rollAreaStr) || 700;
+      const l = Math.max(1, Number(lenEl.value) || 0);
+      const w = Math.max(1, Number(widEl.value) || 0);
+      const net = l * w;
+      const gross = Math.ceil(net * 1.12);
+      const rolls = Math.max(1, Math.ceil(gross / rollArea));
+
+      netEl.textContent = `${net.toLocaleString('id-ID')} m²`;
+      grossEl.textContent = `${gross.toLocaleString('id-ID')} m²`;
+      rollsEl.textContent = `${rolls} roll`;
+
+      const msg =
+        `Halo Membranusantara, saya ingin minta penawaran berdasarkan estimasi:\n` +
+        `• Material: ${label}\n` +
+        `• Ukuran Area: ${l} m × ${w} m (Luas bersih ${net} m², estimasi + overlap ${gross} m² / ±${rolls} roll)\n` +
+        `• Kebutuhan: ${svcEl.value}\n` +
+        `• Lokasi Proyek: ...\n\nMohon informasi harga dan ketersediaannya. Terima kasih.`;
+      waEl.href = `https://wa.me/${waRaw}?text=${encodeURIComponent(msg)}`;
+    }
+
+    [matEl, lenEl, widEl, svcEl].forEach((el) => el.addEventListener('input', update));
+    update();
+  })();
+</script>

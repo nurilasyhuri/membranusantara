@@ -1,0 +1,51 @@
+---
+import { SITE } from '../data/site';
+import { waGeneralUrl } from '../utils/whatsapp';
+---
+
+<footer class="bg-hdpe-deep text-zinc-300 border-t border-white/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
+    <div class="md:col-span-6 space-y-3">
+      <a href="/" class="font-display font-bold text-xl tracking-tight text-white inline-flex items-baseline gap-1">
+        <span>MEMBRANUSANTARA</span>
+        <span class="w-1.5 h-1.5 rounded-sm bg-copper inline-block" aria-hidden="true"></span>
+      </a>
+      <p class="text-sm text-zinc-400 max-w-md leading-relaxed">
+        Supplier material geosintetik (Geomembrane HDPE, Geotextile Non-Woven &amp; Woven, Geobag, Geogrid, Geocell, Drainage Cell, PVD) serta jasa pemasangan dan welding lapangan ke seluruh Indonesia.
+      </p>
+      <p class="text-xs text-zinc-400">{SITE.region}</p>
+    </div>
+
+    <div class="md:col-span-3 space-y-2.5 text-sm">
+      <div class="font-display font-bold text-white text-xs uppercase tracking-wider">Navigasi</div>
+      <ul class="space-y-2 text-zinc-400">
+        <li><a href="/produk/" class="hover:text-white transition-colors">Katalog Material Geosintetik</a></li>
+        <li><a href="/produk/geomembrane-hdpe/" class="hover:text-white transition-colors">Geomembrane HDPE (0,3–2,0 mm)</a></li>
+        <li><a href="/produk/geotextile-non-woven/" class="hover:text-white transition-colors">Geotextile Non-Woven &amp; Woven</a></li>
+        <li><a href="/produk/vegetasi-hydroseeding/" class="hover:text-white transition-colors">Vegetasi Sistem Hydroseeding</a></li>
+        <li><a href="/jasa-pemasangan/" class="hover:text-white transition-colors">Jasa Pemasangan &amp; Welding</a></li>
+      </ul>
+    </div>
+
+    <div class="md:col-span-3 space-y-2.5 text-sm">
+      <div class="font-display font-bold text-white text-xs uppercase tracking-wider">Kontak &amp; Penawaran</div>
+      <p class="text-zinc-300 font-mono text-sm">{SITE.phoneDisplay}</p>
+      <p class="text-xs text-zinc-400">{SITE.hours}</p>
+      <a
+        href={waGeneralUrl('footer')}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 mt-2 px-4 py-2 rounded-md bg-copper hover:bg-copper-hover text-white text-xs font-semibold transition-colors"
+      >
+        <span>Konsultasi via WhatsApp &rarr;</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-zinc-500">
+      <span>&copy; {new Date().getFullYear()} {SITE.name}. Hak cipta dilindungi.</span>
+      <span>Pengiriman Kargo Darat &amp; Laut Seluruh Indonesia</span>
+    </div>
+  </div>
+</footer>

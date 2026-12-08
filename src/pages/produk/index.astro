@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PRODUCTS } from '../../data/products';
+import { waProductUrl } from '../../utils/whatsapp';
+import { getBreadcrumbSchema } from '../../utils/seo';
+
+const breadcrumb = getBreadcrumbSchema([
+  { name: 'Beranda', path: '/' },
+  { name: 'Katalog Produk Geosintetik', path: '/produk/' },
+]);
+---
+
+<BaseLayout
+  title="Katalog Geomembrane, Geotextile & Geosintetik - Membranusantara"
+  description="Katalog material geosintetik: Geomembrane HDPE, Geotextile Non-Woven & Woven, Geobag, Geogrid, Geocell, Drainage Cell, dan PVD kirim se-Indonesia."
+  jsonLd={breadcrumb}
+>
+  <section class="bg-hdpe text-white py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+      <nav aria-label="Breadcrumb" class="text-xs text-zinc-400 flex items-center gap-2">
+        <a href="/" class="hover:text-white">Beranda</a>
+        <span>/</span>
+        <span class="text-white">Katalog Produk</span>
+      </nav>
+      <h1 class="font-display text-3xl sm:text-4xl font-bold tracking-tight">
+        Katalog Material Geosintetik Lengkap
+      </h1>
+      <p class="text-zinc-300 max-w-2xl">
+        Pengadaan material proyek sipil, tambak, dan lingkungan dalam bentuk roll standar maupun panel modular. Tersedia pembelian material saja atau paket plus pemasangan lapangan.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {PRODUCTS.map((product) => (
+          <article class="bg-surface border border-line rounded-lg p-6 sm:p-7 flex flex-col justify-between gap-5">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <span class="font-mono font-semibold text-copper uppercase">{product.category}</span>
+                <span class="font-mono text-ink-muted">{product.specRange}</span>
+              </div>
+              <h2 class="text-xl sm:text-2xl font-bold text-ink">
+                <a href={`/produk/${product.slug}/`} class="hover:text-copper transition-colors">
+                  {product.name}
+                </a>
+              </h2>
+              <p class="text-sm sm:text-base text-ink-soft leading-relaxed">{product.description}</p>
+              <div class="text-xs font-mono text-ink-muted pt-1">
+                Material: {product.material} • Roll/Unit: {product.rollSize}
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-line">
+              <a
+                href={`/produk/${product.slug}/`}
+                class="px-4 py-2.5 rounded-md bg-hdpe hover:bg-black text-white text-xs sm:text-sm font-semibold transition-colors"
+              >
+                Lihat Spesifikasi &amp; Varian
+              </a>
+              <a
+                href={waProductUrl(product.name, product.specRange)}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-4 py-2.5 rounded-md border border-copper text-copper hover:bg-copper-soft text-xs sm:text-sm font-semibold transition-colors"
+              >
+                Tanya Harga via WA
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

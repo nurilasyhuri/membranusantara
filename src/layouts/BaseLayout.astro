@@ -1,0 +1,109 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE } from '../data/site';
+import '../styles/global.css';
+
+export interface Props {
+  title: string;
+  description: string;
+  keywords?: string[];
+  image?: string;
+  jsonLd?: Record<string, any> | Array<Record<string, any>>;
+}
+
+const {
+  title,
+  description,
+  keywords = [
+    'jual geomembrane hdpe',
+    'jual geotextile non woven',
+    'jual geotextile woven',
+    'jasa pemasangan geomembrane',
+    'welding geomembrane hot wedge',
+    'harga geomembrane per meter',
+    'geobag',
+    'geogrid',
+    'geocell',
+    'drainage cell',
+    'membranusantara',
+  ],
+  image = '/images/geomembrane-field.webp',
+  jsonLd,
+} = Astro.props;
+
+const formattedTitle = title.includes(SITE.name) ? title : `${title} - ${SITE.name}`;
+const rawPath = Astro.url.pathname || '/';
+const normalizedPath = rawPath.endsWith('/') ? rawPath : `${rawPath}/`;
+const canonicalUrl = `${SITE.domain}${normalizedPath}`;
+const imageUrl = image.startsWith('http') ? image : `${SITE.domain}${image}`;
+
+const formattedJsonLd = jsonLd
+  ? Array.isArray(jsonLd)
+    ? {
+        '@context': 'https://schema.org',
+        '@graph': jsonLd.map((item) => {
+          if (item && item['@context']) {
+            const { '@context': _, ...rest } = item;
+            return rest;
+          }
+          return item;
+        }),
+      }
+    : jsonLd
+  : null;
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="theme-color" content="#14171c" />
+
+    <title>{formattedTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="keywords" content={keywords.join(', ')} />
+    <meta name="author" content={SITE.name} />
+    <meta name="publisher" content={SITE.name} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:title" content={formattedTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:alt" content={formattedTitle} />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:locale" content="id_ID" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={formattedTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={imageUrl} />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    {formattedJsonLd && (
+      <script is:inline type="application/ld+json" set:html={JSON.stringify(formattedJsonLd)} />
+    )}
+  </head>
+  <body class="bg-canvas text-ink font-sans antialiased min-h-screen flex flex-col selection:bg-copper-soft selection:text-copper">
+    <Header currentPath={normalizedPath} />
+    <main class="flex-1">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>
