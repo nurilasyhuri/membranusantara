@@ -26,6 +26,7 @@ const {
     'geogrid',
     'geocell',
     'drainage cell',
+    'vegetasi hydroseeding',
     'membranusantara',
   ],
   image = '/images/geomembrane-field.webp',
@@ -61,7 +62,7 @@ const formattedJsonLd = jsonLd
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
-    <meta name="theme-color" content="#14171c" />
+    <meta name="theme-color" content="#1e3a5f" />
 
     <title>{formattedTitle}</title>
     <meta name="description" content={description} />
@@ -87,11 +88,11 @@ const formattedJsonLd = jsonLd
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
 
-    <!-- Typography -->
+    <!-- Typography: Plus Jakarta Sans (same family as other sites) + JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
 
@@ -99,7 +100,7 @@ const formattedJsonLd = jsonLd
       <script is:inline type="application/ld+json" set:html={JSON.stringify(formattedJsonLd)} />
     )}
   </head>
-  <body class="bg-canvas text-ink font-sans antialiased min-h-screen flex flex-col selection:bg-copper-soft selection:text-copper">
+  <body class="bg-white text-zinc-900 font-sans antialiased min-h-screen flex flex-col selection:bg-slate-200 selection:text-zinc-900">
     <Header currentPath={normalizedPath} />
     <main class="flex-1">
       <slot />
