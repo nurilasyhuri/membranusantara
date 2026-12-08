@@ -10,42 +10,42 @@ const isHome = currentPath === '/';
 const waUrl = waGeneralUrl('header');
 ---
 
-<header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-zinc-200 text-zinc-900">
+<header class="fixed top-0 left-0 right-0 z-50 transition-colors duration-300 bg-amber-700/95 backdrop-blur-[6px] border-b border-amber-800/70 text-white">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex items-center justify-between h-16 sm:h-20">
-      <!-- Brand Badge (Light Concrete + Safety Amber) -->
+      <!-- Brand Badge (Borpile Model, Safety Amber Color) -->
       <a href="/" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-full bg-amber-600 flex items-center justify-center text-white font-heading font-black text-xs tracking-wider group-hover:bg-amber-700 transition-colors">
+        <div class="w-10 h-10 rounded-full bg-white/15 border border-white/30 flex items-center justify-center text-white font-heading font-black text-xs tracking-wider group-hover:bg-white group-hover:text-amber-800 transition-colors">
           MN
         </div>
-        <span class="font-heading font-black text-base sm:text-lg tracking-wider uppercase text-zinc-900 group-hover:text-amber-700 transition-colors block leading-tight">
+        <span class="font-heading font-black text-base sm:text-lg tracking-wider uppercase text-white group-hover:text-amber-100 transition-colors block leading-tight">
           MEMBRANUSANTARA
         </span>
       </a>
 
       <!-- Clean 4-Link Nav -->
-      <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-6 lg:gap-8 text-xs font-semibold uppercase tracking-wider text-zinc-600">
-        <a href={isHome ? '#produk' : '/produk/'} class="hover:text-amber-700 transition-colors py-2 whitespace-nowrap">
+      <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-6 lg:gap-8 text-xs font-semibold uppercase tracking-wider text-amber-50">
+        <a href={isHome ? '#produk' : '/produk/'} class="hover:text-white transition-colors py-2 whitespace-nowrap">
           Produk
         </a>
-        <a href={isHome ? '#layanan' : '/jasa-pemasangan/'} class="hover:text-amber-700 transition-colors py-2 whitespace-nowrap">
+        <a href={isHome ? '#layanan' : '/jasa-pemasangan/'} class="hover:text-white transition-colors py-2 whitespace-nowrap">
           Layanan
         </a>
-        <a href={isHome ? '#kalkulator' : '/#kalkulator'} class="hover:text-amber-700 transition-colors py-2 whitespace-nowrap">
+        <a href={isHome ? '#kalkulator' : '/#kalkulator'} class="hover:text-white transition-colors py-2 whitespace-nowrap">
           Kalkulator
         </a>
-        <a href={isHome ? '#kontak' : '/#kontak'} class="hover:text-amber-700 transition-colors py-2 whitespace-nowrap">
+        <a href={isHome ? '#kontak' : '/#kontak'} class="hover:text-white transition-colors py-2 whitespace-nowrap">
           Kontak
         </a>
       </nav>
 
-      <!-- Action Button -->
+      <!-- Single Border Action Button (Borpile Model) -->
       <div class="flex items-center gap-3">
         <a
           href={waUrl}
           target="_blank"
           rel="noopener noreferrer"
-          class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-amber-600 hover:bg-amber-700 text-white text-xs font-semibold tracking-wide transition-colors"
+          class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg border border-white/40 hover:bg-white hover:text-amber-800 bg-white/10 text-white text-xs font-semibold tracking-wide transition-colors"
         >
           Hubungi Kami
         </a>
@@ -53,7 +53,7 @@ const waUrl = waGeneralUrl('header');
         <button
           type="button"
           id="mobile-nav-toggle"
-          class="md:hidden p-2 text-zinc-700 hover:text-zinc-950 focus:outline-none"
+          class="md:hidden p-2 text-amber-50 hover:text-white focus:outline-none"
           aria-label="Buka Menu"
         >
           <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -64,26 +64,26 @@ const waUrl = waGeneralUrl('header');
     </div>
 
     <!-- Mobile Dropdown -->
-    <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-zinc-200 text-xs font-semibold uppercase tracking-wider space-y-2 bg-white">
-      <a href={isHome ? '#produk' : '/produk/'} class="mobile-nav-link block py-2 text-zinc-700 hover:text-amber-700">
+    <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-amber-600/60 text-xs font-semibold uppercase tracking-wider space-y-2">
+      <a href={isHome ? '#produk' : '/produk/'} class="mobile-nav-link block py-2 text-amber-50 hover:text-white">
         Produk
       </a>
-      <a href={isHome ? '#layanan' : '/jasa-pemasangan/'} class="mobile-nav-link block py-2 text-zinc-700 hover:text-amber-700">
+      <a href={isHome ? '#layanan' : '/jasa-pemasangan/'} class="mobile-nav-link block py-2 text-amber-50 hover:text-white">
         Layanan
       </a>
-      <a href={isHome ? '#kalkulator' : '/#kalkulator'} class="mobile-nav-link block py-2 text-zinc-700 hover:text-amber-700">
+      <a href={isHome ? '#kalkulator' : '/#kalkulator'} class="mobile-nav-link block py-2 text-amber-50 hover:text-white">
         Kalkulator
       </a>
-      <a href={isHome ? '#kontak' : '/#kontak'} class="mobile-nav-link block py-2 text-zinc-700 hover:text-amber-700">
+      <a href={isHome ? '#kontak' : '/#kontak'} class="mobile-nav-link block py-2 text-amber-50 hover:text-white">
         Kontak
       </a>
 
-      <div class="pt-2 border-t border-zinc-200 normal-case tracking-normal">
+      <div class="pt-2 border-t border-amber-600/60 normal-case tracking-normal">
         <a
           href={waUrl}
           target="_blank"
           rel="noopener noreferrer"
-          class="mobile-nav-link block py-2.5 text-center rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-semibold text-xs transition-colors"
+          class="mobile-nav-link block py-2.5 text-center rounded-lg bg-white hover:bg-amber-50 text-amber-800 font-bold text-xs transition-colors"
         >
           Hubungi Kami
         </a>
