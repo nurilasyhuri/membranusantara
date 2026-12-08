@@ -1,6 +1,7 @@
 ---
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import FloatingWhatsApp from '../components/FloatingWhatsApp.astro';
 import { SITE } from '../data/site';
 import '../styles/global.css';
 
@@ -62,7 +63,7 @@ const formattedJsonLd = jsonLd
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
-    <meta name="theme-color" content="#1e3a5f" />
+    <meta name="theme-color" content="#020617" />
 
     <title>{formattedTitle}</title>
     <meta name="description" content={description} />
@@ -88,11 +89,11 @@ const formattedJsonLd = jsonLd
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
 
-    <!-- Typography: Plus Jakarta Sans (same family as other sites) + JetBrains Mono -->
+    <!-- Google Fonts: Poppins (Same as Borpile Nusantara) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
       rel="stylesheet"
     />
 
@@ -100,11 +101,12 @@ const formattedJsonLd = jsonLd
       <script is:inline type="application/ld+json" set:html={JSON.stringify(formattedJsonLd)} />
     )}
   </head>
-  <body class="bg-white text-zinc-900 font-sans antialiased min-h-screen flex flex-col selection:bg-slate-200 selection:text-zinc-900">
+  <body class="bg-white text-slate-950 font-sans antialiased overflow-x-hidden min-h-screen flex flex-col selection:bg-orange-100 selection:text-orange-900">
     <Header currentPath={normalizedPath} />
-    <main class="flex-1">
+    <main class="flex-1 pt-16 sm:pt-20">
       <slot />
     </main>
     <Footer />
+    <FloatingWhatsApp />
   </body>
 </html>

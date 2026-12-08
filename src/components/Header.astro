@@ -1,5 +1,4 @@
 ---
-import { SITE } from '../data/site';
 import { waGeneralUrl } from '../utils/whatsapp';
 
 interface Props {
@@ -7,94 +6,103 @@ interface Props {
 }
 
 const { currentPath } = Astro.props;
-
-const navItems = [
-  { label: 'Beranda', href: '/' },
-  { label: 'Produk', href: '/produk/' },
-  { label: 'Jasa Pemasangan', href: '/jasa-pemasangan/' },
-  { label: 'Estimasi Roll', href: '/#kalkulator' },
-];
-
-const waHeader = waGeneralUrl('header');
+const isHome = currentPath === '/';
+const waUrl = waGeneralUrl('header');
 ---
 
-<header class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-zinc-200">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-    <a href="/" class="font-extrabold text-lg sm:text-xl tracking-tight text-zinc-900">
-      MEMBRANUSANTARA
-    </a>
-
-    <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-7 text-sm font-medium">
-      {navItems.map((item) => {
-        const active =
-          item.href === '/'
-            ? currentPath === '/'
-            : !item.href.includes('#') && currentPath.startsWith(item.href);
-        return (
-          <a
-            href={item.href}
-            aria-current={active ? 'page' : undefined}
-            class:list={[
-              'transition-colors py-1',
-              active ? 'text-brand font-bold border-b-2 border-brand' : 'text-zinc-600 hover:text-zinc-900',
-            ]}
-          >
-            {item.label}
-          </a>
-        );
-      })}
-    </nav>
-
-    <div class="flex items-center gap-2">
-      <a
-        href={waHeader}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-brand hover:bg-brand-hover text-white text-xs sm:text-sm font-semibold transition-colors"
-      >
-        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2z"/>
-        </svg>
-        <span class="hidden sm:inline">{SITE.phoneDisplay}</span>
-        <span class="sm:hidden">WhatsApp</span>
+<header class="fixed top-0 left-0 right-0 z-50 transition-colors duration-300 bg-slate-950/90 backdrop-blur-[6px] border-b border-slate-800/80 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 sm:h-20">
+      <!-- Brand Badge (Borpile Nusantara Style) -->
+      <a href="/" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-full bg-slate-900 border border-slate-700/80 flex items-center justify-center text-white font-heading font-black text-xs tracking-wider group-hover:border-orange-500 transition-colors">
+          <span class="text-orange-400 font-bold">MN</span>
+        </div>
+        <span class="font-heading font-black text-base sm:text-lg tracking-wider uppercase text-white group-hover:text-orange-400 transition-colors block leading-tight">
+          MEMBRANUSANTARA
+        </span>
       </a>
 
-      <button
-        type="button"
-        id="mobile-menu-btn"
-        aria-label="Buka menu navigasi"
-        aria-expanded="false"
-        aria-controls="mobile-nav"
-        class="md:hidden w-10 h-10 inline-flex items-center justify-center rounded-md border border-zinc-200 text-zinc-700 hover:text-zinc-900"
-      >
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
-        </svg>
-      </button>
+      <!-- Clean 4-Link Nav -->
+      <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-6 lg:gap-8 text-xs font-semibold uppercase tracking-wider text-slate-200">
+        <a href={isHome ? '#produk' : '/produk/'} class="hover:text-orange-400 transition-colors py-2 whitespace-nowrap">
+          Produk
+        </a>
+        <a href={isHome ? '#layanan' : '/jasa-pemasangan/'} class="hover:text-orange-400 transition-colors py-2 whitespace-nowrap">
+          Layanan
+        </a>
+        <a href={isHome ? '#kalkulator' : '/#kalkulator'} class="hover:text-orange-400 transition-colors py-2 whitespace-nowrap">
+          Kalkulator
+        </a>
+        <a href={isHome ? '#kontak' : '/#kontak'} class="hover:text-orange-400 transition-colors py-2 whitespace-nowrap">
+          Kontak
+        </a>
+      </nav>
+
+      <!-- Single Action Button -->
+      <div class="flex items-center gap-3">
+        <a
+          href={waUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg border border-slate-700 hover:border-orange-500 hover:text-orange-400 bg-slate-900/80 text-slate-100 text-xs font-semibold tracking-wide transition-colors"
+        >
+          Hubungi Kami
+        </a>
+
+        <button
+          type="button"
+          id="mobile-nav-toggle"
+          class="md:hidden p-2 text-slate-300 hover:text-white focus:outline-none"
+          aria-label="Buka Menu"
+        >
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
     </div>
-  </div>
 
-  <div id="mobile-nav" class="hidden md:hidden border-t border-zinc-200 bg-white px-4 py-3 space-y-1">
-    {navItems.map((item) => (
-      <a
-        href={item.href}
-        class="block px-3 py-2.5 rounded-md text-sm font-medium text-zinc-700 hover:bg-zinc-100 hover:text-zinc-900"
-      >
-        {item.label}
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-slate-800 text-xs font-semibold uppercase tracking-wider space-y-2">
+      <a href={isHome ? '#produk' : '/produk/'} class="mobile-nav-link block py-2 text-slate-200 hover:text-orange-400">
+        Produk
       </a>
-    ))}
+      <a href={isHome ? '#layanan' : '/jasa-pemasangan/'} class="mobile-nav-link block py-2 text-slate-200 hover:text-orange-400">
+        Layanan
+      </a>
+      <a href={isHome ? '#kalkulator' : '/#kalkulator'} class="mobile-nav-link block py-2 text-slate-200 hover:text-orange-400">
+        Kalkulator
+      </a>
+      <a href={isHome ? '#kontak' : '/#kontak'} class="mobile-nav-link block py-2 text-slate-200 hover:text-orange-400">
+        Kontak
+      </a>
+
+      <div class="pt-2 border-t border-slate-800 normal-case tracking-normal">
+        <a
+          href={waUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mobile-nav-link block py-2.5 text-center rounded-lg bg-orange-700 hover:bg-orange-600 text-white font-semibold text-xs shadow-sm transition-colors"
+        >
+          Hubungi Kami
+        </a>
+      </div>
+    </div>
   </div>
 </header>
 
 <script is:inline>
   (() => {
-    const btn = document.getElementById('mobile-menu-btn');
-    const nav = document.getElementById('mobile-nav');
-    if (!btn || !nav) return;
-    btn.addEventListener('click', () => {
-      const open = !nav.classList.contains('hidden');
-      nav.classList.toggle('hidden');
-      btn.setAttribute('aria-expanded', String(!open));
+    const toggle = document.getElementById('mobile-nav-toggle');
+    const menu = document.getElementById('mobile-menu');
+    if (toggle && menu) {
+      toggle.addEventListener('click', () => menu.classList.toggle('hidden'));
+    }
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        if (menu && !menu.classList.contains('hidden')) menu.classList.add('hidden');
+      });
     });
   })();
 </script>
