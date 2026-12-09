@@ -92,7 +92,7 @@ export const HOME_FAQS = [
       'Penyambungan lembaran panjang dilakukan memakai mesin Hot Wedge Welder (double-track weld) yang menghasilkan dua jalur las paralel dengan saluran uji udara di tengahnya. Untuk area sudut, tambalan, atau sambungan pipa inlet/outlet, digunakan mesin Extrusion Welder dengan kawat las HDPE sejenis.',
   },
   {
-    question: 'Apakah Membranusantara bisa jual material roll saja tanpa jasa pemasangan?',
+    question: 'Apakah Geoprima Nusantara bisa jual material roll saja tanpa jasa pemasangan?',
     answer:
       'Bisa. Anda dapat membeli material roll saja (Geomembrane HDPE, Geotextile Non-Woven/Woven, Geobag, Geogrid, Geocell, Drainage Cell, PVD) maupun mengambil paket lengkap material plus jasa pemasangan dan welding terima beres oleh tim teknisi kami.',
   },
@@ -102,7 +102,7 @@ export const HOME_FAQS = [
       'Untuk perhitungan kebutuhan material yang akurat, tambahkan sekitar 10%–15% dari luas bersih kolam/lahan guna mengompensasi sambungan overlapping (10–15 cm per sambungan), parit pengunci keliling (anchor trench), serta penyesuaian bentuk sudut kemiringan talud.',
   },
   {
-    question: 'Apakah Membranusantara melayani pengiriman dan pemasangan ke luar Pulau Jawa?',
+    question: 'Apakah Geoprima Nusantara melayani pengiriman dan pemasangan ke luar Pulau Jawa?',
     answer:
       'Ya. Kami melayani pengiriman roll geosintetik melalui ekspedisi kargo darat maupun kapal laut serta mobilisasi tim teknisi welding ke seluruh Indonesia, termasuk Sumatera, Kalimantan, Sulawesi, Bali, NTB/NTT, Maluku, dan Papua.',
   },

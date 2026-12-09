@@ -24,7 +24,7 @@ export function getOrganizationSchema() {
     },
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Katalog Material Geosintetik & Jasa Pemasangan Membranusantara',
+      name: 'Katalog Material Geosintetik & Jasa Pemasangan Geoprima Nusantara',
       itemListElement: PRODUCTS.map((p) => ({
         '@type': 'Offer',
         itemOffered: {

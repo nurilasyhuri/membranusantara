@@ -1,9 +1,9 @@
 export const SITE = {
-  name: 'Membranusantara',
-  domain: 'https://membranusantara.com',
-  tagline: 'Supplier Material Geosintetik & Jasa Pemasangan Geomembrane Seluruh Indonesia',
+  name: 'Geoprima Nusantara',
+  domain: 'https://geoprimanusantara.com',
+  tagline: 'Supplier Material Geosintetik & Jasa Pemasangan Seluruh Indonesia',
   description:
-    'Membranusantara menyediakan jual geomembrane HDPE (0,3–2,0 mm), geotextile non-woven & woven, geobag, geogrid, geocell, drainage cell, serta jasa pemasangan dan welding profesional ke seluruh Indonesia.',
+    'Geoprima Nusantara menyediakan 25+ material geosintetik lengkap (Geomembrane HDPE, Geotextile Non-Woven & Woven, Geogrid, Geocomposite, Geocell, Geotube, Geobag, Geonet, GCL, Drainage Cell, Modular Tank, Pipa HDPE, Geofoam, hingga Vegetasi Hydroseeding) serta jasa pemasangan profesional ke seluruh Indonesia.',
   whatsappRaw: '6285183002070',
   phoneDisplay: '0851-8300-2070',
   phoneInternational: '+62 851-8300-2070',
