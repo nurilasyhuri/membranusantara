@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { PRODUCTS } from '../data/products';
+import { PRODUCTS, PRODUCT_CATEGORIES } from '../data/products';
 import { INSTALLATION_SERVICES, HOME_FAQS } from '../data/services';
 import { SITE } from '../data/site';
 import { waGeneralUrl, waProductUrl, waServiceUrl } from '../utils/whatsapp';
@@ -34,7 +34,7 @@ const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_F
         </h1>
 
         <p class="text-sm sm:text-base lg:text-lg text-amber-50/90 leading-relaxed font-normal max-w-2xl">
-          Supplier material geosintetik lengkap (Geomembrane HDPE, Geotextile Non-Woven &amp; Woven, Geobag, Geogrid, Geocell, Drainage Cell, PVD, Vegetasi Hydroseeding) dan jasa pemasangan welding profesional ke seluruh Indonesia.
+          Supplier 25+ material geosintetik lengkap (Geomembrane HDPE, Geotextile Non-Woven &amp; Woven, Geogrid, Geocomposite, Geocell, Geotube, Geobag, Geonet, GCL, Drainage Cell, Modular Tank, Pipa HDPE, Geofoam, hingga Vegetasi Hydroseeding) beserta jasa pemasangan profesional ke seluruh Indonesia.
         </p>
 
         <div class="pt-2 space-y-3">
@@ -117,26 +117,54 @@ const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_F
     </div>
   </section>
 
-  <!-- Katalog 9 Produk Geosintetik -->
+  <!-- Katalog 25 Produk Geosintetik -->
   <section id="produk" class="py-20 bg-zinc-50 border-b border-zinc-200 scroll-mt-16">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
         <div class="max-w-2xl">
           <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-zinc-900 tracking-normal">
-            Katalog Material Geosintetik Lengkap
+            Katalog Material Geosintetik Lengkap ({PRODUCTS.length} Produk)
           </h2>
           <p class="text-zinc-600 text-sm sm:text-base mt-2">
-            Pengadaan material roll standar dan paket proyek untuk jalan raya, tambak, embung, IPAL, lereng, serta vegetasi hydroseeding.
+            Pengadaan material roll standar, pipa HDPE, proteksi erosi, dan paket proyek untuk jalan raya, tambak, embung, IPAL, TPA, pantai, serta vegetasi lereng.
           </p>
         </div>
-        <a href="/produk/" class="text-xs sm:text-sm font-semibold text-amber-700 hover:text-amber-600 transition-colors">
+        <a href="/produk/" class="text-xs sm:text-sm font-semibold text-amber-700 hover:text-amber-600 transition-colors shrink-0">
           Lihat Semua Spesifikasi &rarr;
         </a>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Filter Kategori -->
+      <div class="flex flex-wrap items-center gap-2 mb-8" role="tablist" aria-label="Filter kategori produk">
+        <button
+          type="button"
+          data-cat-filter="all"
+          aria-pressed="true"
+          class="cat-filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-amber-600 text-white border-amber-600"
+        >
+          Semua ({PRODUCTS.length})
+        </button>
+        {PRODUCT_CATEGORIES.map((cat) => {
+          const count = PRODUCTS.filter((p) => p.category === cat).length;
+          return (
+            <button
+              type="button"
+              data-cat-filter={cat}
+              aria-pressed="false"
+              class="cat-filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-white text-zinc-700 border-zinc-200 hover:border-amber-500 hover:text-amber-700"
+            >
+              {cat} ({count})
+            </button>
+          );
+        })}
+      </div>
+
+      <div id="home-product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {PRODUCTS.map((product) => (
-          <article class="group bg-white border border-zinc-200 hover:border-amber-500 rounded-2xl overflow-hidden flex flex-col justify-between transition-colors">
+          <article
+            data-product-category={product.category}
+            class="product-card group bg-white border border-zinc-200 hover:border-amber-500 rounded-2xl overflow-hidden flex flex-col justify-between transition-colors"
+          >
             <div>
               <a href={`/produk/${product.slug}/`} class="block relative aspect-[4/3] bg-zinc-100 overflow-hidden border-b border-zinc-200">
                 <img
@@ -456,5 +484,29 @@ const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_F
 
     [matEl, lenEl, widEl, svcEl].forEach((el) => el.addEventListener('input', update));
     update();
+  })();
+
+  (() => {
+    const buttons = document.querySelectorAll('.cat-filter-btn');
+    const cards = document.querySelectorAll('#home-product-grid .product-card');
+    if (!buttons.length || !cards.length) return;
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const selected = btn.getAttribute('data-cat-filter') || 'all';
+        buttons.forEach((b) => {
+          const active = b === btn;
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          b.className = active
+            ? 'cat-filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-amber-600 text-white border-amber-600'
+            : 'cat-filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-white text-zinc-700 border-zinc-200 hover:border-amber-500 hover:text-amber-700';
+        });
+        cards.forEach((card) => {
+          const cat = card.getAttribute('data-product-category');
+          const show = selected === 'all' || cat === selected;
+          card.classList.toggle('hidden', !show);
+        });
+      });
+    });
   })();
 </script>
