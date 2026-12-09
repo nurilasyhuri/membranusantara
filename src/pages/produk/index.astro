@@ -35,24 +35,38 @@ const breadcrumb = getBreadcrumbSchema([
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         {PRODUCTS.map((product) => (
-          <article class="bg-white border border-zinc-200 hover:border-amber-500 rounded-2xl p-6 sm:p-7 flex flex-col justify-between gap-5 transition-colors">
-            <div class="space-y-2.5">
-              <div class="flex items-center justify-between gap-2 text-xs">
-                <span class="px-2.5 py-1 rounded-md bg-amber-50 text-amber-800 border border-amber-200/70 font-semibold">{product.category}</span>
-                <span class="text-zinc-500 font-semibold">{product.specRange}</span>
-              </div>
-              <h2 class="text-xl sm:text-2xl font-bold text-zinc-900">
-                <a href={`/produk/${product.slug}/`} class="hover:text-amber-700 transition-colors">
-                  {product.name}
-                </a>
-              </h2>
-              <p class="text-sm text-zinc-600 leading-relaxed">{product.description}</p>
-              <div class="text-xs text-zinc-500 pt-1">
-                Material: {product.material} &bull; Kemasan: {product.rollSize}
+          <article class="group bg-white border border-zinc-200 hover:border-amber-500 rounded-2xl overflow-hidden flex flex-col justify-between transition-colors">
+            <div>
+              <a href={`/produk/${product.slug}/`} class="block relative aspect-[4/3] bg-zinc-100 overflow-hidden border-b border-zinc-200">
+                <img
+                  src={product.image}
+                  alt={product.imageAlt}
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/95 text-amber-800 border border-amber-200/80 text-xs font-semibold shadow-xs">
+                  {product.category}
+                </span>
+              </a>
+
+              <div class="p-6 sm:p-7 pb-5 space-y-2.5">
+                <div class="text-xs text-zinc-500 font-semibold">{product.specRange}</div>
+                <h2 class="text-xl sm:text-2xl font-bold text-zinc-900">
+                  <a href={`/produk/${product.slug}/`} class="hover:text-amber-700 transition-colors">
+                    {product.name}
+                  </a>
+                </h2>
+                <p class="text-sm text-zinc-600 leading-relaxed">{product.description}</p>
+                <div class="text-xs text-zinc-500 pt-1">
+                  Material: {product.material} &bull; Kemasan: {product.rollSize}
+                </div>
               </div>
             </div>
 
-            <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-zinc-100">
+            <div class="px-6 sm:px-7 py-4 flex flex-wrap items-center gap-3 border-t border-zinc-100">
               <a
                 href={`/produk/${product.slug}/`}
                 class="px-5 py-2.5 rounded-lg bg-amber-600 hover:bg-amber-700 text-white text-xs sm:text-sm font-semibold transition-colors"

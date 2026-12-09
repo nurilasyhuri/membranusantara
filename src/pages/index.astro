@@ -136,43 +136,56 @@ const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_F
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {PRODUCTS.map((product) => (
-          <article class="group bg-white border border-zinc-200 hover:border-amber-500 rounded-2xl p-6 flex flex-col justify-between gap-5 transition-colors">
-            <div class="space-y-3">
-              <div class="flex items-center justify-between gap-2">
-                <span class="px-2.5 py-1 rounded-md bg-amber-50 text-amber-800 border border-amber-200/70 text-xs font-semibold">
+          <article class="group bg-white border border-zinc-200 hover:border-amber-500 rounded-2xl overflow-hidden flex flex-col justify-between transition-colors">
+            <div>
+              <a href={`/produk/${product.slug}/`} class="block relative aspect-[4/3] bg-zinc-100 overflow-hidden border-b border-zinc-200">
+                <img
+                  src={product.image}
+                  alt={product.imageAlt}
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/95 backdrop-blur-xs text-amber-800 border border-amber-200/80 text-xs font-semibold shadow-xs">
                   {product.category}
                 </span>
-                <a
-                  href={`/produk/${product.slug}/`}
-                  aria-label={`Detail ${product.shortName}`}
-                  class="w-8 h-8 rounded-full bg-zinc-100 group-hover:bg-amber-600 flex items-center justify-center text-zinc-600 group-hover:text-white transition-colors shrink-0"
-                >
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </a>
-              </div>
+              </a>
 
-              <h3 class="text-lg font-bold text-zinc-900 group-hover:text-amber-700 transition-colors">
-                <a href={`/produk/${product.slug}/`}>{product.shortName}</a>
-              </h3>
-
-              <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">{product.summary}</p>
-
-              <div class="pt-3 border-t border-zinc-100 space-y-1 text-xs text-zinc-600">
-                <div class="flex justify-between gap-2">
-                  <span class="text-zinc-400">Spesifikasi</span>
-                  <span class="font-semibold text-zinc-900 text-right">{product.specRange}</span>
+              <div class="p-6 pb-5 space-y-3">
+                <div class="flex items-start justify-between gap-3">
+                  <h3 class="text-lg font-bold text-zinc-900 group-hover:text-amber-700 transition-colors leading-snug">
+                    <a href={`/produk/${product.slug}/`}>{product.shortName}</a>
+                  </h3>
+                  <a
+                    href={`/produk/${product.slug}/`}
+                    aria-label={`Detail ${product.shortName}`}
+                    class="w-8 h-8 rounded-full bg-zinc-100 group-hover:bg-amber-600 flex items-center justify-center text-zinc-600 group-hover:text-white transition-colors shrink-0"
+                  >
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14"></path>
+                      <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                  </a>
                 </div>
-                <div class="flex justify-between gap-2">
-                  <span class="text-zinc-400">Kemasan</span>
-                  <span class="text-zinc-700 text-right">{product.rollSize}</span>
+
+                <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">{product.summary}</p>
+
+                <div class="pt-3 border-t border-zinc-100 space-y-1 text-xs text-zinc-600">
+                  <div class="flex justify-between gap-2">
+                    <span class="text-zinc-400">Spesifikasi</span>
+                    <span class="font-semibold text-zinc-900 text-right">{product.specRange}</span>
+                  </div>
+                  <div class="flex justify-between gap-2">
+                    <span class="text-zinc-400">Kemasan</span>
+                    <span class="text-zinc-700 text-right">{product.rollSize}</span>
+                  </div>
                 </div>
               </div>
             </div>
 
-            <div class="flex items-center justify-between gap-3 pt-3 border-t border-zinc-100 text-xs font-semibold">
+            <div class="px-6 py-4 flex items-center justify-between gap-3 border-t border-zinc-100 text-xs font-semibold">
               <a href={`/produk/${product.slug}/`} class="text-zinc-700 hover:text-amber-700 transition-colors">
                 Detail &amp; Varian &rarr;
               </a>

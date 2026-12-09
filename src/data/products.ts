@@ -3,6 +3,8 @@ export interface GeosyntheticProduct {
   name: string;
   shortName: string;
   category: 'Liner Kedap Air' | 'Separasi & Filtrasi' | 'Perkuatan Tanah' | 'Drainase' | 'Proteksi Erosi & Vegetasi';
+  image: string;
+  imageAlt: string;
   specRange: string;
   rollSize: string;
   material: string;
@@ -21,6 +23,8 @@ export const PRODUCTS: GeosyntheticProduct[] = [
     name: 'Geomembrane HDPE (Smooth & Textured)',
     shortName: 'Geomembrane HDPE',
     category: 'Liner Kedap Air',
+    image: '/images/produk/geomembrane-hdpe.webp',
+    imageAlt: 'Roll dan pemasangan Geomembrane HDPE kedap air untuk embung dan tambak',
     specRange: '0,3 mm – 2,0 mm',
     rollSize: '5,8 m / 7 m × 50–100 m',
     material: 'High-Density Polyethylene (HDPE) + Carbon Black UV 2–3%',
@@ -49,6 +53,8 @@ export const PRODUCTS: GeosyntheticProduct[] = [
     name: 'Geotextile Non-Woven (PET / PP)',
     shortName: 'Geotextile Non-Woven',
     category: 'Separasi & Filtrasi',
+    image: '/images/produk/geotextile-non-woven.webp',
+    imageAlt: 'Penggelaran Geotextile Non-Woven putih untuk separasi dan filtrasi tanah proyek jalan',
     specRange: '150 – 600 gsm',
     rollSize: '4 m × 100 m (400 m²/roll)',
     material: 'Polyester (PET) / Polypropylene (PP) Needle-Punched',
@@ -77,6 +83,8 @@ export const PRODUCTS: GeosyntheticProduct[] = [
     name: 'Geotextile Woven (Polypropylene)',
     shortName: 'Geotextile Woven',
     category: 'Perkuatan Tanah',
+    image: '/images/produk/geotextile-woven.webp',
+    imageAlt: 'Geotextile Woven hitam polypropylene terpasang untuk stabilisasi tanah dasar jalan',
     specRange: '150 – 300 gsm',
     rollSize: '4 m × 150 m / 4 m × 200 m',
     material: 'Polypropylene (PP) Slit-Film Teranyam',
@@ -104,6 +112,8 @@ export const PRODUCTS: GeosyntheticProduct[] = [
     name: 'Geobag (Woven & Non-Woven)',
     shortName: 'Geobag',
     category: 'Perkuatan Tanah',
+    image: '/images/produk/geobag.webp',
+    imageAlt: 'Susunan Geobag berisi pasir sebagai penahan abrasi pantai dan tanggul sungai',
     specRange: '400 – 600 gsm',
     rollSize: 'Custom (1,0×0,7 m hingga 2,4×1,4 m)',
     material: 'Geotextile Non-Woven / Woven Jahit Ganda UV Stabilized',
@@ -130,6 +140,8 @@ export const PRODUCTS: GeosyntheticProduct[] = [
     name: 'Geogrid (Biaxial & Uniaxial)',
     shortName: 'Geogrid',
     category: 'Perkuatan Tanah',
+    image: '/images/produk/geogrid.webp',
+    imageAlt: 'Geogrid Biaxial hitam mengunci agregat batu pecah pada pondasi jalan',
     specRange: '20 – 150 kN/m',
     rollSize: '3,95 m × 50 m',
     material: 'Polypropylene (PP) / Polyester (PET) Coated',
@@ -156,6 +168,8 @@ export const PRODUCTS: GeosyntheticProduct[] = [
     name: 'Geocell HDPE (Honeycomb 3D)',
     shortName: 'Geocell HDPE',
     category: 'Perkuatan Tanah',
+    image: '/images/produk/geocell.webp',
+    imageAlt: 'Struktur sarang lebah 3D Geocell HDPE terpasang pada proteksi erosi lereng',
     specRange: 'Tinggi 100 / 150 / 200 mm',
     rollSize: 'Panel modular (±20–25 m²/panel)',
     material: 'HDPE Textured & Perforated Ultrasonic Welded',
@@ -182,6 +196,8 @@ export const PRODUCTS: GeosyntheticProduct[] = [
     name: 'Drainage Cell (Sub-Surface Drain)',
     shortName: 'Drainage Cell',
     category: 'Drainase',
+    image: '/images/produk/drainage-cell.webp',
+    imageAlt: 'Panel modular Drainage Cell terpasang di dak beton untuk sistem roof garden',
     specRange: 'Tebal 20 mm / 30 mm',
     rollSize: 'Panel 50 × 50 cm (4 pcs = 1 m²)',
     material: 'Recycled Polypropylene (PP) High Compressive Strength',
@@ -208,6 +224,8 @@ export const PRODUCTS: GeosyntheticProduct[] = [
     name: 'PVD (Prefabricated Vertical Drain)',
     shortName: 'Vertical Drain (PVD)',
     category: 'Drainase',
+    image: '/images/produk/vertical-drain-pvd.webp',
+    imageAlt: 'Roll Prefabricated Vertical Drain (PVD) di lokasi proyek perbaikan tanah lunak reklamasi',
     specRange: 'Lebar 100 mm × Tebal 3–4 mm',
     rollSize: 'Roll 200 m / 300 m',
     material: 'Core PP Bergelombang + Filter Jacket Geotextile Non-Woven',
@@ -233,6 +251,8 @@ export const PRODUCTS: GeosyntheticProduct[] = [
     name: 'Vegetasi Sistem Hydroseeding (Proteksi Erosi Lereng)',
     shortName: 'Vegetasi Hydroseeding',
     category: 'Proteksi Erosi & Vegetasi',
+    image: '/images/produk/vegetasi-hydroseeding.webp',
+    imageAlt: 'Penyemprotan vegetasi sistem hydroseeding untuk pengendalian erosi lereng jalan tol',
     specRange: 'Lereng 45° – 65°+ • Cover > 80%',
     rollSize: 'Paket Material & Jasa Semprot per m²',
     material: 'Media Campuran Soil Amendment + Material Pengikat + LCC Mixed Seeds',
