@@ -6,6 +6,7 @@ export default {
       fontFamily: {
         sans: ['Poppins', 'system-ui', '-apple-system', 'sans-serif'],
         heading: ['Poppins', 'system-ui', 'sans-serif'],
+        brand: ['Montserrat', 'system-ui', '-apple-system', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
     },
