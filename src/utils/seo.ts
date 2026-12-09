@@ -111,3 +111,45 @@ export function getFaqSchema(faqs: Array<{ question: string; answer: string }>) 
     })),
   };
 }
+
+export function getArticleSchema(article: {
+  slug: string;
+  title: string;
+  description: string;
+  publishDate: string;
+  author: string;
+  heroImage: string;
+  category: string;
+}) {
+  const url = abs(`/artikel/${article.slug}/`);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    '@id': `${url}#article`,
+    headline: article.title,
+    description: article.description,
+    image: abs(article.heroImage),
+    datePublished: article.publishDate,
+    dateModified: article.publishDate,
+    articleSection: article.category,
+    inLanguage: 'id-ID',
+    author: {
+      '@type': 'Organization',
+      name: article.author,
+      url: `${SITE.domain}/`,
+    },
+    publisher: {
+      '@type': 'Organization',
+      '@id': `${SITE.domain}/#business`,
+      name: SITE.name,
+      logo: {
+        '@type': 'ImageObject',
+        url: abs('/favicon.svg'),
+      },
+    },
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': url,
+    },
+  };
+}

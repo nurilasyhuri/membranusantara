@@ -1,0 +1,148 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PRODUCT_CATEGORIES } from '../../data/products';
+import { getBreadcrumbSchema } from '../../utils/seo';
+
+const allArticles = (await getCollection('artikel')).sort((a, b) => {
+  const dateDiff = b.data.publishDate.localeCompare(a.data.publishDate);
+  if (dateDiff !== 0) return dateDiff;
+  return a.data.title.localeCompare(b.data.title);
+});
+
+const breadcrumb = getBreadcrumbSchema([
+  { name: 'Beranda', path: '/' },
+  { name: 'Artikel & Panduan Teknis', path: '/artikel/' },
+]);
+---
+
+<BaseLayout
+  title="Artikel & Panduan Teknis Geosintetik - Geoprima Nusantara"
+  description="Kumpulan artikel teknis, panduan spesifikasi, estimasi kebutuhan volume, dan SOP pemasangan 25 material geosintetik dari Tim Teknik Geoprima Nusantara."
+  jsonLd={breadcrumb}
+>
+  <section class="bg-zinc-50 border-b border-zinc-200 py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-3">
+      <nav aria-label="Breadcrumb" class="text-xs text-zinc-500 flex items-center gap-2">
+        <a href="/" class="hover:text-amber-700">Beranda</a>
+        <span>/</span>
+        <span class="text-zinc-900 font-medium">Artikel &amp; Panduan Teknis</span>
+      </nav>
+      <h1 class="text-3xl sm:text-4xl font-bold text-zinc-900 tracking-normal">
+        Artikel &amp; Panduan Teknis Geosintetik
+      </h1>
+      <p class="text-zinc-600 text-sm sm:text-base max-w-2xl">
+        Referensi pemilihan spesifikasi, perhitungan kebutuhan roll/unit, metode pemasangan, dan kontrol kualitas lapangan untuk seluruh 25 produk geosintetik Geoprima Nusantara.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-12 sm:py-14 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <!-- Swipeable Category Filter on Mobile -->
+      <div
+        class="flex md:flex-wrap items-center gap-2 overflow-x-auto pb-2 -mx-4 px-4 md:mx-0 md:px-0 md:pb-0 no-scrollbar"
+        role="tablist"
+        aria-label="Filter kategori artikel"
+      >
+        <button
+          type="button"
+          data-art-filter="all"
+          aria-pressed="true"
+          class="art-filter-btn shrink-0 whitespace-nowrap min-h-[40px] px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-amber-600 text-white border-amber-600"
+        >
+          Semua ({allArticles.length})
+        </button>
+        {PRODUCT_CATEGORIES.map((cat) => {
+          const count = allArticles.filter((a) => a.data.category === cat).length;
+          return (
+            <button
+              type="button"
+              data-art-filter={cat}
+              aria-pressed="false"
+              class="art-filter-btn shrink-0 whitespace-nowrap min-h-[40px] px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-white text-zinc-700 border-zinc-200 hover:border-amber-500 hover:text-amber-700"
+            >
+              {cat} ({count})
+            </button>
+          );
+        })}
+      </div>
+
+      <div id="artikel-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {allArticles.map((entry) => (
+          <article
+            data-art-category={entry.data.category}
+            class="art-card group bg-white border border-zinc-200 hover:border-amber-500 rounded-2xl overflow-hidden flex flex-col justify-between transition-colors"
+          >
+            <div>
+              <a
+                href={`/artikel/${entry.slug}/`}
+                class="block relative aspect-[4/3] bg-zinc-100 overflow-hidden border-b border-zinc-200"
+              >
+                <img
+                  src={entry.data.heroImage}
+                  alt={entry.data.title}
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/95 text-amber-800 border border-amber-200/80 text-xs font-semibold shadow-xs">
+                  {entry.data.productName}
+                </span>
+              </a>
+
+              <div class="p-4 sm:p-5 space-y-2.5">
+                <div class="flex items-center justify-between gap-2 text-xs text-zinc-500">
+                  <span>{entry.data.category}</span>
+                  <time datetime={entry.data.publishDate}>{entry.data.publishDate}</time>
+                </div>
+                <h2 class="text-base sm:text-lg font-bold text-zinc-900 group-hover:text-amber-700 transition-colors leading-snug">
+                  <a href={`/artikel/${entry.slug}/`}>{entry.data.title}</a>
+                </h2>
+                <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed line-clamp-3">
+                  {entry.data.description}
+                </p>
+              </div>
+            </div>
+
+            <div class="px-4 sm:px-5 py-3.5 border-t border-zinc-100 flex items-center justify-between gap-3 text-xs font-semibold">
+              <a href={`/artikel/${entry.slug}/`} class="py-1 text-amber-700 hover:text-amber-600">
+                Baca Panduan &rarr;
+              </a>
+              <a href={`/produk/${entry.data.productSlug}/`} class="py-1 text-zinc-600 hover:text-zinc-900">
+                Lihat Produk
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline>
+  (() => {
+    const buttons = document.querySelectorAll('.art-filter-btn');
+    const cards = document.querySelectorAll('#artikel-grid .art-card');
+    if (!buttons.length || !cards.length) return;
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const selected = btn.getAttribute('data-art-filter') || 'all';
+        buttons.forEach((b) => {
+          const active = b === btn;
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          b.className = active
+            ? 'art-filter-btn shrink-0 whitespace-nowrap min-h-[40px] px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-amber-600 text-white border-amber-600'
+            : 'art-filter-btn shrink-0 whitespace-nowrap min-h-[40px] px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-white text-zinc-700 border-zinc-200 hover:border-amber-500 hover:text-amber-700';
+        });
+        cards.forEach((card) => {
+          const cat = card.getAttribute('data-art-category');
+          card.classList.toggle('hidden', selected !== 'all' && cat !== selected);
+        });
+      });
+    });
+  })();
+</script>

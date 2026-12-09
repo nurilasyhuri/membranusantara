@@ -23,13 +23,16 @@ const waUrl = waGeneralUrl('header');
         </span>
       </a>
 
-      <!-- Clean 4-Link Nav -->
+      <!-- Clean 5-Link Nav -->
       <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-6 lg:gap-8 text-xs font-semibold uppercase tracking-wider text-amber-50">
         <a href={isHome ? '#produk' : '/produk/'} class="hover:text-white transition-colors py-2 whitespace-nowrap">
           Produk
         </a>
         <a href={isHome ? '#layanan' : '/jasa-pemasangan/'} class="hover:text-white transition-colors py-2 whitespace-nowrap">
           Layanan
+        </a>
+        <a href="/artikel/" class="hover:text-white transition-colors py-2 whitespace-nowrap">
+          Artikel
         </a>
         <a href={isHome ? '#kalkulator' : '/#kalkulator'} class="hover:text-white transition-colors py-2 whitespace-nowrap">
           Kalkulator
@@ -70,6 +73,9 @@ const waUrl = waGeneralUrl('header');
       </a>
       <a href={isHome ? '#layanan' : '/jasa-pemasangan/'} class="mobile-nav-link block py-2 text-amber-50 hover:text-white">
         Layanan
+      </a>
+      <a href="/artikel/" class="mobile-nav-link block py-2 text-amber-50 hover:text-white">
+        Artikel
       </a>
       <a href={isHome ? '#kalkulator' : '/#kalkulator'} class="mobile-nav-link block py-2 text-amber-50 hover:text-white">
         Kalkulator
