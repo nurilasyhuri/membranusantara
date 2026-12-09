@@ -59,18 +59,18 @@ const jsonLd = [
             {product.description}
           </p>
 
-          <div class="flex flex-wrap items-center gap-3 pt-2">
+          <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-2">
             <a
               href={waProductUrl(product.name, product.specRange)}
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm transition-colors"
+              class="min-h-[44px] inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm transition-colors text-center"
             >
               <span>Minta Harga &amp; Stok via WhatsApp</span>
             </a>
             <a
               href="/jasa-pemasangan/"
-              class="inline-flex items-center gap-2 px-5 py-3 rounded-lg border border-zinc-300 bg-white hover:border-amber-600 hover:text-amber-700 text-zinc-900 font-semibold text-sm transition-colors"
+              class="min-h-[44px] inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg border border-zinc-300 bg-white hover:border-amber-600 hover:text-amber-700 text-zinc-900 font-semibold text-sm transition-colors text-center"
             >
               <span>Lihat Jasa Pemasangan</span>
             </a>
@@ -112,8 +112,31 @@ const jsonLd = [
       </div>
 
       <div class="space-y-4">
-        <h2 class="text-2xl font-bold text-zinc-900">Pilihan Varian &amp; Rekomendasi Pemakaian</h2>
-        <div class="overflow-x-auto bg-white border border-zinc-200 rounded-xl">
+        <h2 class="text-xl sm:text-2xl font-bold text-zinc-900">Pilihan Varian &amp; Rekomendasi Pemakaian</h2>
+
+        <!-- Mobile Card List (no horizontal table clipping on narrow phones) -->
+        <div class="md:hidden space-y-3">
+          {product.variants.map((v) => (
+            <div class="bg-white border border-zinc-200 rounded-xl p-4 space-y-3">
+              <div class="font-bold text-zinc-900 text-sm">{v.label}</div>
+              <p class="text-xs text-zinc-600 leading-relaxed">{v.usage}</p>
+              <div class="flex items-center justify-between gap-2 pt-2 border-t border-zinc-100 text-xs">
+                <span class="text-zinc-500">Kemasan: <strong class="text-zinc-800 font-semibold">{v.roll}</strong></span>
+              </div>
+              <a
+                href={waProductUrl(product.name, v.label)}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full min-h-[44px] inline-flex items-center justify-center rounded-lg bg-amber-50 border border-amber-200 text-amber-800 hover:bg-amber-100 font-semibold text-xs transition-colors"
+              >
+                Tanya Harga Varian Ini via WA &rarr;
+              </a>
+            </div>
+          ))}
+        </div>
+
+        <!-- Desktop Table -->
+        <div class="hidden md:block overflow-x-auto bg-white border border-zinc-200 rounded-xl">
           <table class="w-full text-left border-collapse text-sm">
             <thead>
               <tr class="bg-zinc-100 border-b border-zinc-200 text-zinc-900">

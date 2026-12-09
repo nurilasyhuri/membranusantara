@@ -134,13 +134,13 @@ const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_F
         </a>
       </div>
 
-      <!-- Filter Kategori -->
-      <div class="flex flex-wrap items-center gap-2 mb-8" role="tablist" aria-label="Filter kategori produk">
+      <!-- Filter Kategori (Horizontal swipe on mobile, wrap on desktop) -->
+      <div class="flex md:flex-wrap items-center gap-2 mb-6 sm:mb-8 overflow-x-auto pb-2 -mx-4 px-4 md:mx-0 md:px-0 md:pb-0 no-scrollbar" role="tablist" aria-label="Filter kategori produk">
         <button
           type="button"
           data-cat-filter="all"
           aria-pressed="true"
-          class="cat-filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-amber-600 text-white border-amber-600"
+          class="cat-filter-btn shrink-0 whitespace-nowrap min-h-[40px] px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-amber-600 text-white border-amber-600"
         >
           Semua ({PRODUCTS.length})
         </button>
@@ -151,7 +151,7 @@ const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_F
               type="button"
               data-cat-filter={cat}
               aria-pressed="false"
-              class="cat-filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-white text-zinc-700 border-zinc-200 hover:border-amber-500 hover:text-amber-700"
+              class="cat-filter-btn shrink-0 whitespace-nowrap min-h-[40px] px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-white text-zinc-700 border-zinc-200 hover:border-amber-500 hover:text-amber-700"
             >
               {cat} ({count})
             </button>
@@ -159,11 +159,15 @@ const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_F
         })}
       </div>
 
-      <div id="home-product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {PRODUCTS.map((product) => (
+      <div id="home-product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+        {PRODUCTS.map((product, idx) => (
           <article
             data-product-category={product.category}
-            class="product-card group bg-white border border-zinc-200 hover:border-amber-500 rounded-2xl overflow-hidden flex flex-col justify-between transition-colors"
+            data-product-index={idx}
+            class:list={[
+              'product-card group bg-white border border-zinc-200 hover:border-amber-500 rounded-2xl overflow-hidden flex flex-col justify-between transition-colors',
+              idx >= 9 ? 'hidden' : '',
+            ]}
           >
             <div>
               <a href={`/produk/${product.slug}/`} class="block relative aspect-[4/3] bg-zinc-100 overflow-hidden border-b border-zinc-200">
@@ -181,7 +185,7 @@ const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_F
                 </span>
               </a>
 
-              <div class="p-6 pb-5 space-y-3">
+              <div class="p-4 sm:p-6 pb-4 sm:pb-5 space-y-3">
                 <div class="flex items-start justify-between gap-3">
                   <h3 class="text-lg font-bold text-zinc-900 group-hover:text-amber-700 transition-colors leading-snug">
                     <a href={`/produk/${product.slug}/`}>{product.shortName}</a>
@@ -213,21 +217,31 @@ const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_F
               </div>
             </div>
 
-            <div class="px-6 py-4 flex items-center justify-between gap-3 border-t border-zinc-100 text-xs font-semibold">
-              <a href={`/produk/${product.slug}/`} class="text-zinc-700 hover:text-amber-700 transition-colors">
+            <div class="px-4 sm:px-6 py-3.5 sm:py-4 flex items-center justify-between gap-3 border-t border-zinc-100 text-xs font-semibold">
+              <a href={`/produk/${product.slug}/`} class="py-1.5 text-zinc-700 hover:text-amber-700 transition-colors">
                 Detail &amp; Varian &rarr;
               </a>
               <a
                 href={waProductUrl(product.name, product.specRange)}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="text-amber-700 hover:text-amber-600"
+                class="py-1.5 text-amber-700 hover:text-amber-600"
               >
                 Tanya Harga WA
               </a>
             </div>
           </article>
         ))}
+      </div>
+
+      <div id="home-show-all-wrap" class="mt-8 text-center">
+        <button
+          type="button"
+          id="home-show-all-btn"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[44px] px-6 py-3 rounded-lg border border-zinc-300 bg-white hover:border-amber-600 hover:text-amber-700 text-zinc-900 font-semibold text-sm transition-colors"
+        >
+          <span>Tampilkan Semua {PRODUCTS.length} Produk (+{PRODUCTS.length - 9} lainnya)</span>
+        </button>
       </div>
     </div>
   </section>
@@ -337,7 +351,7 @@ const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_F
             </label>
             <select
               id="calc-material"
-              class="w-full px-3.5 py-2.5 rounded-lg border border-zinc-300 bg-white text-zinc-900 text-sm sm:text-base focus:outline-none focus:border-amber-600"
+              class="w-full min-h-[44px] px-3.5 py-2.5 rounded-lg border border-zinc-300 bg-white text-zinc-900 text-base focus:outline-none focus:border-amber-600"
             >
               <option value="Geomembrane HDPE 0,5 mm|700">Geomembrane HDPE 0,5 mm (Roll 7×100 m = 700 m²)</option>
               <option value="Geomembrane HDPE 0,75 mm|700">Geomembrane HDPE 0,75 mm (Roll 7×100 m = 700 m²)</option>
@@ -359,7 +373,7 @@ const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_F
                 type="number"
                 min="1"
                 value="30"
-                class="w-full px-3.5 py-2.5 rounded-lg border border-zinc-300 bg-white text-zinc-900 text-sm sm:text-base focus:outline-none focus:border-amber-600"
+                class="w-full min-h-[44px] px-3.5 py-2.5 rounded-lg border border-zinc-300 bg-white text-zinc-900 text-base focus:outline-none focus:border-amber-600"
               />
             </div>
             <div>
@@ -371,7 +385,7 @@ const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_F
                 type="number"
                 min="1"
                 value="20"
-                class="w-full px-3.5 py-2.5 rounded-lg border border-zinc-300 bg-white text-zinc-900 text-sm sm:text-base focus:outline-none focus:border-amber-600"
+                class="w-full min-h-[44px] px-3.5 py-2.5 rounded-lg border border-zinc-300 bg-white text-zinc-900 text-base focus:outline-none focus:border-amber-600"
               />
             </div>
           </div>
@@ -382,7 +396,7 @@ const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_F
             </label>
             <select
               id="calc-service"
-              class="w-full px-3.5 py-2.5 rounded-lg border border-zinc-300 bg-white text-zinc-900 text-sm sm:text-base focus:outline-none focus:border-amber-600"
+              class="w-full min-h-[44px] px-3.5 py-2.5 rounded-lg border border-zinc-300 bg-white text-zinc-900 text-base focus:outline-none focus:border-amber-600"
             >
               <option value="Material + Jasa Pemasangan & Welding">Material + Jasa Pemasangan &amp; Welding</option>
               <option value="Pembelian Material Roll Saja">Pembelian Material Roll Saja</option>
@@ -489,24 +503,44 @@ const jsonLd = [getOrganizationSchema(), getWebsiteSchema(), getFaqSchema(HOME_F
   (() => {
     const buttons = document.querySelectorAll('.cat-filter-btn');
     const cards = document.querySelectorAll('#home-product-grid .product-card');
+    const showAllWrap = document.getElementById('home-show-all-wrap');
+    const showAllBtn = document.getElementById('home-show-all-btn');
     if (!buttons.length || !cards.length) return;
+
+    let expanded = false;
+    let currentCat = 'all';
+
+    function renderGrid() {
+      cards.forEach((card) => {
+        const cat = card.getAttribute('data-product-category');
+        const idx = Number(card.getAttribute('data-product-index') || '0');
+        const show = currentCat === 'all' ? expanded || idx < 9 : cat === currentCat;
+        card.classList.toggle('hidden', !show);
+      });
+      if (showAllWrap) {
+        showAllWrap.classList.toggle('hidden', currentCat !== 'all' || expanded);
+      }
+    }
 
     buttons.forEach((btn) => {
       btn.addEventListener('click', () => {
-        const selected = btn.getAttribute('data-cat-filter') || 'all';
+        currentCat = btn.getAttribute('data-cat-filter') || 'all';
         buttons.forEach((b) => {
           const active = b === btn;
           b.setAttribute('aria-pressed', active ? 'true' : 'false');
           b.className = active
-            ? 'cat-filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-amber-600 text-white border-amber-600'
-            : 'cat-filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-white text-zinc-700 border-zinc-200 hover:border-amber-500 hover:text-amber-700';
+            ? 'cat-filter-btn shrink-0 whitespace-nowrap min-h-[40px] px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-amber-600 text-white border-amber-600'
+            : 'cat-filter-btn shrink-0 whitespace-nowrap min-h-[40px] px-3.5 py-2 rounded-lg text-xs font-semibold border transition-colors bg-white text-zinc-700 border-zinc-200 hover:border-amber-500 hover:text-amber-700';
         });
-        cards.forEach((card) => {
-          const cat = card.getAttribute('data-product-category');
-          const show = selected === 'all' || cat === selected;
-          card.classList.toggle('hidden', !show);
-        });
+        renderGrid();
       });
     });
+
+    if (showAllBtn) {
+      showAllBtn.addEventListener('click', () => {
+        expanded = true;
+        renderGrid();
+      });
+    }
   })();
 </script>
