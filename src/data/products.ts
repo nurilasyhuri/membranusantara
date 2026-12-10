@@ -1,5 +1,6 @@
 export type ProductCategory =
   | 'Liner Kedap Air'
+  | 'Tangki Air Industri'
   | 'Separasi & Filtrasi'
   | 'Perkuatan Tanah'
   | 'Drainase'
@@ -8,6 +9,7 @@ export type ProductCategory =
 
 export const PRODUCT_CATEGORIES: ProductCategory[] = [
   'Liner Kedap Air',
+  'Tangki Air Industri',
   'Separasi & Filtrasi',
   'Perkuatan Tanah',
   'Drainase',
@@ -767,6 +769,96 @@ export const PRODUCTS: GeosyntheticProduct[] = [
     seoDescription:
       'Jual grass and gravel paver polypropylene interlocking untuk perkuatan rumput, jalur kerikil, parkir hijau, dan taman resapan air se-Indonesia.',
     keywords: ['jual grass paver', 'jual gravel paver', 'grass block plastik', 'harga grass paver per m2'],
+  },
+  {
+    slug: 'tangki-baja-zam',
+    name: 'Tangki Air Baja ZAM (Bolted Steel Tank + PVC Liner)',
+    shortName: 'Tangki Air Baja ZAM',
+    category: 'Tangki Air Industri',
+    image: '/images/produk/tangki-baja-zam.webp',
+    imageAlt: 'Tangki Air Baja ZAM gelombang modular dengan baut dan PVC liner untuk penampungan air industri',
+    specRange: '10 m³ – 5.000+ m³ • Baja ZAM + PVC Liner Food-Grade',
+    rollSize: 'Paket panel baja modular + PVC liner + instalasi',
+    material: 'Baja ZAM (Zinc-Aluminium-Magnesium) Tahan Korosi + PVC Liner Food-Grade',
+    summary:
+      'Tangki air baja tahan karat berbahan ZAM (Zinc-Aluminium-Magnesium) dilengkapi PVC Liner food-grade. Desain modular ringan dengan sistem baut untuk instalasi cepat dan minim perawatan.',
+    description:
+      'Tangki Air Baja ZAM dirancang dari pelat baja gelombang berlapis paduan Zinc-Aluminium-Magnesium yang sangat tahan korosi dan dilengkapi lapisan dalam PVC Liner food-grade yang aman untuk air minum. Struktur modular dengan pemasangan baut memudahkan pengiriman ke lokasi terpencil, perakitan cepat tanpa pengelasan berat, serta fleksibel disesuaikan kapasitasnya.',
+    applications: [
+      'Penampungan air operasional tambang, perkebunan, dan kawasan industri',
+      'Pasokan air minum (WTP/PDAM), penampungan air hujan, dan irigasi pertanian',
+      'Tangki proteksi kebakaran (fire fighting / hydrant tank) gedung dan pabrik',
+      'Proyek reservoir modular di lokasi terpencil yang sulit dijangkau beton cor',
+    ],
+    variants: [
+      { label: 'Kapasitas Kecil – Menengah (10 – 150 m³)', usage: 'Pertanian, irigasi, penampungan air hujan & perumahan', roll: 'Paket panel + liner + baut' },
+      { label: 'Kapasitas Industri (200 – 1.500 m³)', usage: 'Pabrik, perkebunan, air bersih & proteksi kebakaran', roll: 'Paket panel + liner + instalasi' },
+      { label: 'Kapasitas Besar (2.000 – 5.000+ m³)', usage: 'Reservoir pertambangan, PDAM & kawasan industri', roll: 'Paket turnkey + supervisi' },
+    ],
+    seoTitle: 'Jual Tangki Air Baja ZAM Modular + PVC Liner - Geoprima Nusantara',
+    seoDescription:
+      'Jual tangki air baja ZAM (Zinc-Aluminium-Magnesium) modular dengan PVC liner food-grade untuk tambang, irigasi, air minum, dan fire fighting.',
+    keywords: ['tangki air baja zam', 'bolted steel water tank', 'tangki air zincalume liner', 'harga tangki air baja industri', 'tangki air pvc liner'],
+  },
+  {
+    slug: 'tangki-air-gfs',
+    name: 'Tangki Air GFS (Glass-Fused-to-Steel Tank)',
+    shortName: 'Tangki Air GFS',
+    category: 'Tangki Air Industri',
+    image: '/images/produk/tangki-air-gfs.webp',
+    imageAlt: 'Tangki Air GFS Glass-Fused-to-Steel biru kapasitas besar untuk air minum dan pengolahan limbah industri',
+    specRange: '200 m³ – 10.000 m³ • Lapisan Kaca Enamel Anti-Korosi',
+    rollSize: 'Paket panel baja GFS bolted + atap dome + instalasi',
+    material: 'Baja Karbon Tinggi Berlapis Kaca (Glass-Fused-to-Steel) + Sealant Industri',
+    summary:
+      'Tangki Glass-Fused-to-Steel (GFS) yang menggabungkan kekuatan baja dan ketahanan korosi lapisan kaca untuk air minum, air limbah, serta cairan industri berkapasitas 200 hingga 10.000 m³.',
+    description:
+      'Tangki Air GFS memadukan kekuatan struktural pelat baja dengan lapisan kaca (glass enamel) yang dilebur pada suhu tinggi sehingga menghasilkan permukaan halus, higienis, sangat tahan korosi, dan berumur pakai panjang. Ideal untuk penampungan air minum, instalasi pengolahan air limbah (IPAL/WWTP), reaktor biogas, maupun cairan industri dengan biaya perawatan minimal.',
+    applications: [
+      'Reservoir air minum kapasitas besar (PDAM, WTP, dan kawasan industri)',
+      'Tangki pengolahan air limbah (IPAL/WWTP) dan penampungan lindi (leachate) TPA',
+      'Reaktor anaerobik biogas untuk pabrik kelapa sawit (PKS) dan agroindustri',
+      'Penyimpanan cairan proses industri, pertambangan, dan infrastruktur pelabuhan',
+    ],
+    variants: [
+      { label: 'GFS Air Bersih (200 – 1.500 m³)', usage: 'WTP, pasokan air minum & reservoir pabrik', roll: 'Paket panel GFS + instalasi' },
+      { label: 'GFS Limbah & Industri (1.500 – 5.000 m³)', usage: 'IPAL/WWTP, air proses & leachate landfill', roll: 'Paket panel GFS + atap + instalasi' },
+      { label: 'GFS Mega & Biogas (5.000 – 10.000 m³)', usage: 'Reaktor biogas, tambang & reservoir skala kota', roll: 'Paket desain, fabrikasi & supervisi' },
+    ],
+    seoTitle: 'Jual Tangki Air GFS (Glass-Fused-to-Steel) - Geoprima Nusantara',
+    seoDescription:
+      'Jual tangki air GFS (Glass-Fused-to-Steel) kapasitas 200 m³ hingga 10.000 m³ tahan korosi untuk air minum, IPAL, biogas, dan industri.',
+    keywords: ['tangki air gfs', 'glass fused to steel tank indonesia', 'harga tangki gfs', 'tangki ipal gfs', 'tangki air industri kapasitas besar'],
+  },
+  {
+    slug: 'tangki-baja-fbe',
+    name: 'Tangki Air Baja FBE (Fusion Bonded Epoxy Tank)',
+    shortName: 'Tangki Baja FBE',
+    category: 'Tangki Air Industri',
+    image: '/images/produk/tangki-baja-fbe.webp',
+    imageAlt: 'Tangki Air Baja FBE berlapis Fusion Bonded Epoxy untuk penyimpanan cairan kimia dan limbah industri',
+    specRange: '50 m³ – 5.000+ m³ • Coating Fusion Bonded Epoxy',
+    rollSize: 'Paket tangki baja FBE fabrikasi + instalasi & supervisi',
+    material: 'Baja Industri Berlapis Fusion Bonded Epoxy (FBE) Anti-Kimia',
+    summary:
+      'Tangki baja berlapis Fusion Bonded Epoxy (FBE) dengan konstruksi tahan bocor untuk menyimpan cairan kimia berkonsentrasi tinggi, limbah industri, dan air proses pabrik.',
+    description:
+      'Tangki Air Baja FBE dirancang untuk aplikasi industri berat yang membutuhkan ketahanan kimia tinggi dan keamanan maksimal. Menggunakan baja berkualitas dengan lapisan pelindung Fusion Bonded Epoxy serta opsi konstruksi las minim sambungan maupun bolted modular, tangki ini sangat tahan bocor dan cocok bagi pabrik yang mengelola cairan proses maupun limbah kimia.',
+    applications: [
+      'Penyimpanan cairan kimia berkonsentrasi tinggi dan bahan baku proses pabrik',
+      'Penampungan air limbah industri kimia dan fasilitas pengolahan limbah B3',
+      'Tangki raw water dan fire water bertekanan di kawasan manufaktur & migas',
+      'Fasilitas pertambangan, smelter, dan pengolahan mineral industri',
+    ],
+    variants: [
+      { label: 'FBE Bolted Modular (50 – 1.000 m³)', usage: 'Air proses industri, fire water & cairan kimia ringan', roll: 'Paket panel FBE + instalasi' },
+      { label: 'FBE Welded Minim Sambungan (100 – 2.500 m³)', usage: 'Cairan kimia agresif & limbah kimia berbahaya', roll: 'Paket fabrikasi + instalasi lapangan' },
+      { label: 'FBE Kapasitas Besar (2.500 – 5.000+ m³)', usage: 'Reservoir pabrik kimia, migas & pertambangan', roll: 'Paket desain, kalkulasi & supervisi' },
+    ],
+    seoTitle: 'Jual Tangki Baja FBE (Fusion Bonded Epoxy) - Geoprima Nusantara',
+    seoDescription:
+      'Jual tangki air baja FBE (Fusion Bonded Epoxy) tahan kimia dan anti-bocor untuk penyimpanan cairan industri, limbah kimia, dan fire water.',
+    keywords: ['tangki baja fbe', 'fusion bonded epoxy tank', 'tangki penyimpanan kimia baja', 'tangki limbah kimia industri', 'harga tangki baja epoxy'],
   },
 ];
 
