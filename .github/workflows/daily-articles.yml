@@ -2,14 +2,14 @@ name: Daily Per-Product SEO Articles Publisher
 
 on:
   schedule:
-    # Runs every day at 01:00 UTC (08:00 WIB pagi) — 1 article per product per day
+    # Runs every day at 01:00 UTC (08:00 WIB pagi) — safe 3-article daily rotation across all products
     - cron: '0 1 * * *'
   workflow_dispatch:
     inputs:
-      per_product:
-        description: 'Number of new articles to generate per product'
+      max_total:
+        description: 'Maximum total new articles to publish in this run'
         required: false
-        default: '1'
+        default: '3'
 
 permissions:
   contents: write
@@ -30,8 +30,8 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Generate 1 daily SEO article per product (25 products)
-        run: node scripts/generate-daily-articles.mjs --per-product ${{ github.event.inputs.per_product || '1' }}
+      - name: Generate daily rotated SEO articles (3 per day across catalog)
+        run: node scripts/generate-daily-articles.mjs --per-product 1 --max-total ${{ github.event.inputs.max_total || '3' }}
 
       - name: Validate Astro build & sitemap
         run: npm run build

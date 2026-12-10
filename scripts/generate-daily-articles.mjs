@@ -376,6 +376,7 @@ Butuh spesifikasi lengkap atau estimasi harga proyek untuk **${product.shortName
 function parseArgs(argv) {
   const args = {
     perProduct: 1,
+    maxTotal: Infinity,
     product: null,
     dryRun: false,
   };
@@ -383,6 +384,8 @@ function parseArgs(argv) {
     const a = argv[i];
     if (a === '--per-product' && argv[i + 1]) {
       args.perProduct = Math.max(1, Number(argv[++i]) || 1);
+    } else if (a === '--max-total' && argv[i + 1]) {
+      args.maxTotal = Math.max(1, Number(argv[++i]) || 1);
     } else if (a === '--product' && argv[i + 1]) {
       args.product = argv[++i];
     } else if (a === '--dry-run') {
@@ -444,15 +447,24 @@ function main() {
     process.exit(1);
   }
 
+  // Fair rotation: prioritize products with the fewest existing articles first
+  const orderedProducts = [...targetProducts]
+    .map((product, index) => {
+      const candidates = buildCandidatesForProduct(product);
+      const existingCount = candidates.filter((c) => existingFiles.has(c.slug)).length;
+      return { product, candidates, existingCount, index };
+    })
+    .sort((a, b) => a.existingCount - b.existingCount || a.index - b.index);
+
   const publishDate = getWibDateString();
   const created = [];
 
-  for (const product of targetProducts) {
-    const candidates = buildCandidatesForProduct(product);
+  for (const { product, candidates } of orderedProducts) {
+    if (created.length >= args.maxTotal) break;
     let generatedForProduct = 0;
 
     for (const candidate of candidates) {
-      if (generatedForProduct >= args.perProduct) break;
+      if (generatedForProduct >= args.perProduct || created.length >= args.maxTotal) break;
       if (existingFiles.has(candidate.slug)) continue;
 
       const md = renderMarkdown({

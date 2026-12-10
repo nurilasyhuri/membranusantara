@@ -1,8 +1,8 @@
 # Geoprima Nusantara
 
-> Supplier 25+ Material Geosintetik Lengkap & Kontraktor Jasa Pemasangan Seluruh Indonesia.
+> Supplier 28+ Material Geosintetik, Tangki Air Baja Industri (ZAM, GFS, FBE) & Kontraktor Jasa Pemasangan Seluruh Indonesia.
 
-Geoprima Nusantara melayani pengadaan roll material geosintetik, pipa HDPE, proteksi erosi, dan jasa pemasangan serta welding (hot wedge & extrusion) untuk tambak udang, tambak garam, embung, waduk, kolam IPAL/limbah, TPA, perkuatan jalan, pantai, serta vegetasi lereng di seluruh Indonesia.
+Geoprima Nusantara melayani pengadaan roll material geosintetik, tangki air baja industri (ZAM, GFS, FBE), pipa HDPE, proteksi erosi, dan jasa pemasangan serta welding (hot wedge & extrusion) untuk tambak udang, tambak garam, embung, waduk, kolam IPAL/limbah, TPA, perkuatan jalan, pantai, pertambangan, serta vegetasi lereng di seluruh Indonesia.
 
 ## Informasi Kontak Resmi
 - Brand: Geoprima Nusantara
@@ -12,10 +12,11 @@ Geoprima Nusantara melayani pengadaan roll material geosintetik, pipa HDPE, prot
 
 ## Halaman Utama
 - Beranda & Kalkulator Estimasi Kebutuhan: https://geoprimanusantara.com/
-- Katalog 25 Material Geosintetik: https://geoprimanusantara.com/produk/
+- Katalog 28 Produk Geosintetik & Tangki Baja: https://geoprimanusantara.com/produk/
+- Artikel & Panduan Teknis Proyek: https://geoprimanusantara.com/artikel/
 - Jasa Pemasangan & Welding Geomembrane: https://geoprimanusantara.com/jasa-pemasangan/
 
-## Katalog 25 Produk Utama
+## Katalog 28 Produk Utama
 - Geomembrane HDPE (0,3–3,0 mm): https://geoprimanusantara.com/produk/geomembrane-hdpe/
 - Geotextile Non-Woven (150–2.200 gsm): https://geoprimanusantara.com/produk/geotextile-non-woven/
 - Geotextile Woven (PP / PET): https://geoprimanusantara.com/produk/geotextile-woven/
@@ -41,3 +42,6 @@ Geoprima Nusantara melayani pengadaan roll material geosintetik, pipa HDPE, prot
 - Segmental Retaining Wall (MSE Wall): https://geoprimanusantara.com/produk/segmental-retaining-wall/
 - Reinforced Slopes Wall: https://geoprimanusantara.com/produk/reinforced-slopes-wall/
 - Grass and Gravel Paver: https://geoprimanusantara.com/produk/grass-gravel-paver/
+- Tangki Air Baja ZAM (Bolted Steel Tank + PVC Liner): https://geoprimanusantara.com/produk/tangki-baja-zam/
+- Tangki Air GFS (Glass-Fused-to-Steel Tank): https://geoprimanusantara.com/produk/tangki-air-gfs/
+- Tangki Air Baja FBE (Fusion Bonded Epoxy Tank): https://geoprimanusantara.com/produk/tangki-baja-fbe/

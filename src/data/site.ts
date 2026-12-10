@@ -3,7 +3,7 @@ export const SITE = {
   domain: 'https://geoprimanusantara.com',
   tagline: 'Supplier Material Geosintetik & Jasa Pemasangan Seluruh Indonesia',
   description:
-    'Geoprima Nusantara menyediakan 25+ material geosintetik lengkap (Geomembrane HDPE, Geotextile Non-Woven & Woven, Geogrid, Geocomposite, Geocell, Geotube, Geobag, Geonet, GCL, Drainage Cell, Modular Tank, Pipa HDPE, Geofoam, hingga Vegetasi Hydroseeding) serta jasa pemasangan profesional ke seluruh Indonesia.',
+    'Geoprima Nusantara menyediakan 28+ material geosintetik & tangki air baja industri lengkap (Geomembrane HDPE, Geotextile, Geogrid, Geotube, Tangki Baja ZAM/GFS/FBE, Modular Tank, Pipa HDPE, hingga Hydroseeding) serta jasa pemasangan profesional se-Indonesia.',
   whatsappRaw: '6285183002070',
   phoneDisplay: '0851-8300-2070',
   phoneInternational: '+62 851-8300-2070',
