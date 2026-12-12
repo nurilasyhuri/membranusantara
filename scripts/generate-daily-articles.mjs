@@ -2,6 +2,144 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
+// --- Buying Keyword Enrichment (auto-injected) ---
+const __BUYING_KW_MARKER = '<!-- buying-kw-v1 -->';
+const __BUYING_KW_RULES = [
+  {
+    "pattern": "geomembrane|hdpe|liner",
+    "tags": [
+      "jual geomembrane hdpe",
+      "jasa pemasangan geomembrane",
+      "harga geomembrane per m2",
+      "distributor geomembrane proyek"
+    ],
+    "h2": "Jual Geomembrane HDPE, Jasa Pemasangan & Harga per m²",
+    "intro": "Membutuhkan **distributor jual geomembrane HDPE** atau **jasa pemasangan geomembrane profesional** untuk tambak, kolam limbah, TPA, atau embung? **Geoprima Nusantara** menyediakan geomembrane ketebalan 0.5 mm – 2.0 mm lengkap dengan teknisi welding berpengalaman.",
+    "bullets": [
+      "**Jual Geomembrane HDPE Virgin Resin SNI/GRI-GM13**: Tahan UV, tahan zat kimia korosif, dan kedap air 100%.",
+      "**Jasa Pemasangan & Welding Geomembrane**: Menggunakan mesin wedge welder dan extrusion welder dengan uji kualitas sambungan.",
+      "**Harga Geomembrane per Roll & per m² Kompetitif**: Pengiriman cepat ke seluruh proyek di Indonesia."
+    ],
+    "faqQ1": "Berapa harga jual geomembrane HDPE per m² atau per roll?",
+    "faqA1": "Harga geomembrane ditentukan oleh ketebalan (0.5 mm, 0.75 mm, 1.0 mm, 1.5 mm, 2.0 mm), volume kebutuhan proyek, dan opsi paket jasa pasang. Hubungi Geoprima Nusantara untuk penawaran terbaru.",
+    "faqQ2": "Apakah Geoprima Nusantara menyediakan jasa pemasangan geomembrane ke luar Jawa?",
+    "faqA2": "Ya, tim aplikator kami siap dimobilisasi ke proyek tambak, pertambangan, dan infrastruktur di seluruh wilayah Indonesia."
+  },
+  {
+    "pattern": "geotextile",
+    "tags": [
+      "jual geotextile woven non woven",
+      "distributor geotextile proyek",
+      "harga geotextile per m2",
+      "supplier geosintetik jalan"
+    ],
+    "h2": "Jual Geotextile Woven & Non-Woven, Distributor & Harga per m²",
+    "intro": "Mencari **distributor jual geotextile woven & non-woven** untuk proyek jalan, timbunan tanah lunak, drainase, atau curing beton? **Geoprima Nusantara** menyuplai geotextile berbagai gramasi (150 – 600 gsm) siap kirim cepat dengan dokumen spesifikasi teknis lengkap.",
+    "bullets": [
+      "**Jual Geotextile Woven PP/PET & Non-Woven Continuous Filament**: Kuat tarik tinggi, stabilisasi tanah optimal, dan filtrasi presisi.",
+      "**Stok Ready & Pengiriman Skala Proyek**: Melayani kebutuhan kontraktor jalan tol, tambang, perkebunan, dan pelabuhan.",
+      "**Harga Geotextile per Roll & per m² Terbaik**: Tersedia dukungan konsultasi spesifikasi teknis sesuai dokumen tender."
+    ],
+    "faqQ1": "Berapa harga geotextile woven dan non-woven per m²?",
+    "faqA1": "Harga geotextile tergantung jenis (woven atau non-woven), gramasi (gsm), kuat tarik (kN/m), serta volume pemesanan. Konsultasikan spesifikasi proyek Anda untuk mendapatkan penawaran harga terbaik.",
+    "faqQ2": "Apakah tersedia sertifikat uji material untuk kebutuhan proyek tender?",
+    "faqA2": "Ya, setiap pengiriman material geosintetik dari Geoprima Nusantara dapat disertai data sheet spesifikasi teknis dan laporan uji laboratorium."
+  },
+  {
+    "pattern": "geogrid|geocell|geobag|drainage|gcl|cocomesh|pvd|tangki",
+    "tags": [
+      "supplier geosintetik indonesia",
+      "jual geogrid geocell geobag",
+      "harga material geosintetik",
+      "jasa pemasangan geosintetik"
+    ],
+    "h2": "Supplier Jual Material Geosintetik, Jasa Aplikasi & Harga Proyek",
+    "intro": "Sedang mencari **supplier material geosintetik** (Geogrid, Geocell, Geobag, Drainage Cell, GCL, Cocomesh, PVD) dengan stok terjamin? **Geoprima Nusantara** melayani pengadaan material sekaligus **jasa pemasangan geosintetik** untuk proyek sipil, tambang, dan proteksi pantai.",
+    "bullets": [
+      "**Distributor Resmi Material Geosintetik Lengkap**: Produk teruji untuk perkuatan lereng, drainase bawah permukaan, dan proteksi abrasi.",
+      "**Dukungan Teknis & Jasa Pemasangan Lapangan**: Membantu pemilihan tipe material paling efisien sesuai kondisi tanah proyek.",
+      "**Harga Supplier Langsung & Pengiriman Nasional**: Siap mendukung jadwal proyek kontraktor BUMN maupun swasta."
+    ],
+    "faqQ1": "Bagaimana cara memesan material geosintetik dan cek harga proyek?",
+    "faqA1": "Kirimkan jenis material, spesifikasi teknis, dan perkiraan volume (m²/roll/unit) kepada tim Geoprima Nusantara untuk mendapatkan penawaran harga dan estimasi pengiriman.",
+    "faqQ2": "Apakah bisa konsultasi pemilihan jenis geosintetik sebelum membeli?",
+    "faqA2": "Tentu. Tim teknik kami siap membantu membandingkan opsi material agar sesuai beban rencana dan anggaran proyek Anda."
+  },
+  {
+    "pattern": ".*",
+    "tags": [
+      "supplier geosintetik proyek",
+      "jual geotextile & geomembrane",
+      "harga geosintetik per m2",
+      "distributor geosintetik indonesia"
+    ],
+    "h2": "Distributor Geosintetik, Jasa Pemasangan & Penawaran Harga Proyek",
+    "intro": "Percayakan kebutuhan **pengadaan material geosintetik** dan **jasa pemasangan lapangan** kepada **Geoprima Nusantara**. Kami menyediakan solusi lengkap untuk proyek jalan, tambak, landfill, drainase, dan perkuatan lereng di seluruh Indonesia.",
+    "bullets": [
+      "**Stok Material Geosintetik Berkualitas Tinggi**: Memenuhi standar teknis proyek konstruksi sipil dan lingkungan.",
+      "**Layanan Pengiriman Cepat & Aplikator Berpengalaman**: Menjamin kelancaran progres pekerjaan di lapangan.",
+      "**Harga Kompetitif untuk Pembelian Roll maupun Proyek Besar**: Konsultasi teknis gratis sebelum pemesanan."
+    ],
+    "faqQ1": "Apakah Geoprima Nusantara melayani pengadaan untuk proyek luar pulau?",
+    "faqA1": "Ya, kami melayani pengiriman material geosintetik ke seluruh wilayah Sumatera, Jawa, Kalimantan, Sulawesi, Bali, hingga Papua.",
+    "faqQ2": "Apakah tersedia jasa pemasangan selain pembelian material?",
+    "faqA2": "Ya, kami menyediakan opsi pembelian material saja maupun paket lengkap termasuk jasa instalasi dan pengujian sambungan."
+  }
+];
+
+function __enrichBuyingKeywordsMd(raw, slug) {
+  if (!raw || raw.includes(__BUYING_KW_MARKER)) return raw;
+  const fmMatch = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (!fmMatch) return raw;
+  let fm = fmMatch[1];
+  const body = raw.slice(fmMatch[0].length);
+  const combined = `${slug} ${fm}`;
+  const rule = __BUYING_KW_RULES.find((r) => new RegExp(r.pattern, 'i').test(combined)) || __BUYING_KW_RULES[__BUYING_KW_RULES.length - 1];
+
+  const inlineMatch = fm.match(/^(tags:\s*)\[(.*?)\](\s*)$/m);
+  if (inlineMatch) {
+    const prefix = inlineMatch[1];
+    const inner = inlineMatch[2];
+    const quoteChar = inner.includes('"') ? '"' : "'";
+    const existing = [];
+    const itemRegex = /["']([^"']+)["']|([^,\s][^,]*)/g;
+    let m;
+    while ((m = itemRegex.exec(inner)) !== null) {
+      const val = (m[1] || m[2] || '').trim();
+      if (val) existing.push(val);
+    }
+    const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+    const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+    if (toAdd.length > 0) {
+      const merged = [...existing, ...toAdd].map((t) => `${quoteChar}${t.replace(new RegExp(quoteChar, 'g'), '')}${quoteChar}`);
+      fm = fm.replace(inlineMatch[0], `${prefix}[${merged.join(', ')}]${inlineMatch[3]}`);
+    }
+  } else {
+    const blockMatch = fm.match(/^tags:\s*\n((?:[ \t]*-[ \t]+.+\n?)+)/m);
+    if (blockMatch) {
+      const blockLines = blockMatch[1].split('\n').filter((l) => l.trim().startsWith('-'));
+      const existing = blockLines.map((l) => l.replace(/^[ \t]*-[ \t]+/, '').replace(/^["']|["']$/g, '').trim());
+      const lowerSet = new Set(existing.map((t) => t.toLowerCase()));
+      const toAdd = rule.tags.filter((t) => !lowerSet.has(t.toLowerCase()));
+      if (toAdd.length > 0) {
+        const firstLine = blockLines[0] || "  - 'x'";
+        const indentMatch = firstLine.match(/^([ \t]*-[ \t]+)/);
+        const indent = indentMatch ? indentMatch[1] : '  - ';
+        const trimmedVal = firstLine.replace(/^[ \t]*-[ \t]+/, '').trim();
+        const quote = trimmedVal.startsWith("'") ? "'" : trimmedVal.startsWith('"') ? '"' : '';
+        const extraLines = toAdd.map((t) => `${indent}${quote}${t}${quote}`).join('\n');
+        const originalBlock = blockMatch[0].replace(/\n$/, '');
+        const trailingNl = blockMatch[0].endsWith('\n') ? '\n' : '';
+        fm = fm.replace(blockMatch[0], `${originalBlock}\n${extraLines}${trailingNl}`);
+      }
+    }
+  }
+
+  const section = `\n\n${__BUYING_KW_MARKER}\n---\n\n## ${rule.h2}\n\n${rule.intro}\n\n${rule.bullets.map((b) => `- ${b}`).join('\n')}\n\n### Pertanyaan Umum Seputar Layanan & Harga\n\n**${rule.faqQ1}**\n${rule.faqA1}\n\n**${rule.faqQ2}**\n${rule.faqA2}\n`;
+  return `---\n${fm}\n---${body.trimEnd()}${section}`;
+}
+
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = path.resolve(__dirname, '..');
@@ -478,7 +616,7 @@ function main() {
 
       const outPath = path.join(articlesDir, `${candidate.slug}.md`);
       if (!args.dryRun) {
-        fs.writeFileSync(outPath, md, 'utf8');
+        fs.writeFileSync(outPath, __enrichBuyingKeywordsMd(md, candidate.slug), 'utf8');
       }
       existingFiles.add(candidate.slug);
       created.push({ product: product.slug, slug: candidate.slug });

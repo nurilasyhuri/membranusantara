@@ -7,7 +7,7 @@ author: "Tim Teknik Geoprima Nusantara"
 category: "Perkuatan Tanah"
 productSlug: "geobag"
 productName: "Geobag / Geocontainer"
-tags: ["geobag-geocontainer", "perkuatan-tanah", "panduan-teknis", "geosintetik", "geoprima-nusantara"]
+tags: ["geobag-geocontainer", "perkuatan-tanah", "panduan-teknis", "geosintetik", "geoprima-nusantara", "jual geotextile woven non woven", "distributor geotextile proyek", "harga geotextile per m2", "supplier geosintetik jalan"]
 heroImage: "/images/produk/geobag.webp"
 featured: true
 ---
@@ -55,3 +55,22 @@ Keduanya tersedia. Anda dapat memesan pengadaan material saja (pengiriman kargo 
 ---
 
 Butuh spesifikasi lengkap atau estimasi harga proyek untuk **Geobag / Geocontainer**? Lihat detail lengkap di halaman [Spesifikasi Geobag / Geocontainer](/produk/geobag/) atau pelajari layanan [Jasa Pemasangan Geosintetik](/jasa-pemasangan/) dari Geoprima Nusantara.
+
+<!-- buying-kw-v1 -->
+---
+
+## Jual Geotextile Woven & Non-Woven, Distributor & Harga per m²
+
+Mencari **distributor jual geotextile woven & non-woven** untuk proyek jalan, timbunan tanah lunak, drainase, atau curing beton? **Geoprima Nusantara** menyuplai geotextile berbagai gramasi (150 – 600 gsm) siap kirim cepat dengan dokumen spesifikasi teknis lengkap.
+
+- **Jual Geotextile Woven PP/PET & Non-Woven Continuous Filament**: Kuat tarik tinggi, stabilisasi tanah optimal, dan filtrasi presisi.
+- **Stok Ready & Pengiriman Skala Proyek**: Melayani kebutuhan kontraktor jalan tol, tambang, perkebunan, dan pelabuhan.
+- **Harga Geotextile per Roll & per m² Terbaik**: Tersedia dukungan konsultasi spesifikasi teknis sesuai dokumen tender.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga geotextile woven dan non-woven per m²?**
+Harga geotextile tergantung jenis (woven atau non-woven), gramasi (gsm), kuat tarik (kN/m), serta volume pemesanan. Konsultasikan spesifikasi proyek Anda untuk mendapatkan penawaran harga terbaik.
+
+**Apakah tersedia sertifikat uji material untuk kebutuhan proyek tender?**
+Ya, setiap pengiriman material geosintetik dari Geoprima Nusantara dapat disertai data sheet spesifikasi teknis dan laporan uji laboratorium.

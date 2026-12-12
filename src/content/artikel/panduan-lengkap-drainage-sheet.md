@@ -7,7 +7,7 @@ author: "Tim Teknik Geoprima Nusantara"
 category: "Drainase"
 productSlug: "drainage-sheet"
 productName: "Drainage Sheet"
-tags: ["drainage-sheet", "drainase", "panduan-teknis", "geosintetik", "geoprima-nusantara"]
+tags: ["drainage-sheet", "drainase", "panduan-teknis", "geosintetik", "geoprima-nusantara", "jual geomembrane hdpe", "jasa pemasangan geomembrane", "harga geomembrane per m2", "distributor geomembrane proyek"]
 heroImage: "/images/produk/drainage-sheet.webp"
 featured: true
 ---
@@ -55,3 +55,22 @@ Keduanya tersedia. Anda dapat memesan pengadaan material saja (pengiriman kargo 
 ---
 
 Butuh spesifikasi lengkap atau estimasi harga proyek untuk **Drainage Sheet**? Lihat detail lengkap di halaman [Spesifikasi Drainage Sheet](/produk/drainage-sheet/) atau pelajari layanan [Jasa Pemasangan Geosintetik](/jasa-pemasangan/) dari Geoprima Nusantara.
+
+<!-- buying-kw-v1 -->
+---
+
+## Jual Geomembrane HDPE, Jasa Pemasangan & Harga per m²
+
+Membutuhkan **distributor jual geomembrane HDPE** atau **jasa pemasangan geomembrane profesional** untuk tambak, kolam limbah, TPA, atau embung? **Geoprima Nusantara** menyediakan geomembrane ketebalan 0.5 mm – 2.0 mm lengkap dengan teknisi welding berpengalaman.
+
+- **Jual Geomembrane HDPE Virgin Resin SNI/GRI-GM13**: Tahan UV, tahan zat kimia korosif, dan kedap air 100%.
+- **Jasa Pemasangan & Welding Geomembrane**: Menggunakan mesin wedge welder dan extrusion welder dengan uji kualitas sambungan.
+- **Harga Geomembrane per Roll & per m² Kompetitif**: Pengiriman cepat ke seluruh proyek di Indonesia.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Berapa harga jual geomembrane HDPE per m² atau per roll?**
+Harga geomembrane ditentukan oleh ketebalan (0.5 mm, 0.75 mm, 1.0 mm, 1.5 mm, 2.0 mm), volume kebutuhan proyek, dan opsi paket jasa pasang. Hubungi Geoprima Nusantara untuk penawaran terbaru.
+
+**Apakah Geoprima Nusantara menyediakan jasa pemasangan geomembrane ke luar Jawa?**
+Ya, tim aplikator kami siap dimobilisasi ke proyek tambak, pertambangan, dan infrastruktur di seluruh wilayah Indonesia.

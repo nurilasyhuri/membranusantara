@@ -7,7 +7,7 @@ author: "Tim Teknik Geoprima Nusantara"
 category: "Tangki Air Industri"
 productSlug: "tangki-air-gfs"
 productName: "Tangki Air GFS"
-tags: ["tangki-air-gfs", "tangki-air-industri", "panduan-teknis", "geosintetik", "geoprima-nusantara"]
+tags: ["tangki-air-gfs", "tangki-air-industri", "panduan-teknis", "geosintetik", "geoprima-nusantara", "supplier geosintetik indonesia", "jual geogrid geocell geobag", "harga material geosintetik", "jasa pemasangan geosintetik"]
 heroImage: "/images/produk/tangki-air-gfs.webp"
 featured: true
 ---
@@ -57,3 +57,22 @@ Keduanya tersedia. Anda dapat memesan pengadaan material saja (pengiriman kargo 
 ---
 
 Butuh spesifikasi lengkap atau estimasi harga proyek untuk **Tangki Air GFS**? Lihat detail lengkap di halaman [Spesifikasi Tangki Air GFS](/produk/tangki-air-gfs/) atau pelajari layanan [Jasa Pemasangan Geosintetik](/jasa-pemasangan/) dari Geoprima Nusantara.
+
+<!-- buying-kw-v1 -->
+---
+
+## Supplier Jual Material Geosintetik, Jasa Aplikasi & Harga Proyek
+
+Sedang mencari **supplier material geosintetik** (Geogrid, Geocell, Geobag, Drainage Cell, GCL, Cocomesh, PVD) dengan stok terjamin? **Geoprima Nusantara** melayani pengadaan material sekaligus **jasa pemasangan geosintetik** untuk proyek sipil, tambang, dan proteksi pantai.
+
+- **Distributor Resmi Material Geosintetik Lengkap**: Produk teruji untuk perkuatan lereng, drainase bawah permukaan, dan proteksi abrasi.
+- **Dukungan Teknis & Jasa Pemasangan Lapangan**: Membantu pemilihan tipe material paling efisien sesuai kondisi tanah proyek.
+- **Harga Supplier Langsung & Pengiriman Nasional**: Siap mendukung jadwal proyek kontraktor BUMN maupun swasta.
+
+### Pertanyaan Umum Seputar Layanan & Harga
+
+**Bagaimana cara memesan material geosintetik dan cek harga proyek?**
+Kirimkan jenis material, spesifikasi teknis, dan perkiraan volume (m²/roll/unit) kepada tim Geoprima Nusantara untuk mendapatkan penawaran harga dan estimasi pengiriman.
+
+**Apakah bisa konsultasi pemilihan jenis geosintetik sebelum membeli?**
+Tentu. Tim teknik kami siap membantu membandingkan opsi material agar sesuai beban rencana dan anggaran proyek Anda.
