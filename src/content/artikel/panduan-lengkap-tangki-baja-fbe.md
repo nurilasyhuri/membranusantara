@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap Tangki Baja FBE: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Supplier & Jual Tangki Baja FBE: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan Tangki Baja FBE: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis Tangki Air Baja FBE (Fusion Bonded Epoxy Tank) (50 m³ – 5.000+ m³ • Coating Fusion Bonded Epoxy), keunggulan material Baja Industri Berlapis Fusion Bonded Epoxy (FBE) Anti-Kimia, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-10"

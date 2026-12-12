@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap Grass & Gravel Paver: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Supplier & Jual Grass & Gravel Paver: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan Grass & Gravel Paver: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis Grass and Gravel Paver (Modul Perkuatan Rumput & Kerikil) (Tebal 40 – 50 mm • Permeable Interlocking), keunggulan material Polypropylene (PP) Berpori dengan Snap-On Connectors, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

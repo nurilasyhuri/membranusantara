@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap Geotextile Non-Woven: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Jual & Distributor Geotextile Non-Woven: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan Geotextile Non-Woven: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis Geotextile Non-Woven (PET / PP) (150 – 2.200 gsm), keunggulan material Polyester (PET) / Polypropylene (PP) Needle-Punched, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

@@ -1,5 +1,5 @@
 ---
-title: "Cara Menghitung Kebutuhan & Estimasi Volume Geotextile Woven di Jawa Timur & Surabaya"
+title: "Jual & Distributor: Kebutuhan & Estimasi Volume Geotextile Woven di Jawa Timur & Surabaya"
 seoTitle: "Hitung Kebutuhan Geotextile Woven Jawa Timur & Surabaya - Geoprima Nusantara"
 description: "Panduan praktis menghitung luas, jumlah roll/unit, dan toleransi overlap Geotextile Woven (4 m × 150 m / 4 m × 200 m) untuk proyek di Jawa Timur & Surabaya."
 publishDate: "2026-12-10"

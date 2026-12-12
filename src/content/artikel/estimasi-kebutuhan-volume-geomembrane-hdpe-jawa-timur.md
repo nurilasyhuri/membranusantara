@@ -1,5 +1,5 @@
 ---
-title: "Cara Menghitung Kebutuhan & Estimasi Volume Geomembrane HDPE di Jawa Timur & Surabaya"
+title: "Jual & Jasa Pasang: Kebutuhan & Estimasi Volume Geomembrane HDPE di Jawa Timur & Surabaya"
 seoTitle: "Hitung Kebutuhan Geomembrane HDPE Jawa Timur & Surabaya - Geoprima Nusantara"
 description: "Panduan praktis menghitung luas, jumlah roll/unit, dan toleransi overlap Geomembrane HDPE (5,8 m / 7 m × 50–100 m) untuk proyek di Jawa Timur & Surabaya."
 publishDate: "2026-12-10"

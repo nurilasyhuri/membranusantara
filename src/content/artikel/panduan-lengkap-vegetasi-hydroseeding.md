@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap Vegetasi Hydroseeding: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Supplier & Jual Vegetasi Hydroseeding: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan Vegetasi Hydroseeding: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis Vegetasi Sistem Templok & Hydroseeding (Lereng 45° – 65°+ • Cover > 80%), keunggulan material Media Soil Amendment + Tackifier Pengikat + LCC Mixed Seeds, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

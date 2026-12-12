@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap Segmental Retaining Wall: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Supplier & Jual Segmental Retaining Wall: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan Segmental Retaining Wall: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis Segmental Retaining Wall (MSE Wall Modular Block) (Modular Concrete Block + Geogrid MSE), keunggulan material Concrete Modular Block Interlocking + Perkuatan Uniaxial Geogrid, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

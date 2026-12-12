@@ -1,5 +1,5 @@
 ---
-title: "Cara Menghitung Kebutuhan & Estimasi Volume Geocell HDPE di Jawa Timur & Surabaya"
+title: "Jual & Jasa Pasang: Kebutuhan & Estimasi Volume Geocell HDPE di Jawa Timur & Surabaya"
 seoTitle: "Hitung Kebutuhan Geocell HDPE Jawa Timur & Surabaya - Geoprima Nusantara"
 description: "Panduan praktis menghitung luas, jumlah roll/unit, dan toleransi overlap Geocell HDPE (Panel modular (±20–25 m²/panel)) untuk proyek di Jawa Timur & Surabaya."
 publishDate: "2026-12-11"

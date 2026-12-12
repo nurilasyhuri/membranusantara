@@ -1,5 +1,5 @@
 ---
-title: "Cara Menghitung Kebutuhan & Estimasi Volume Geotextile Non-Woven di Jawa Timur & Surabaya"
+title: "Jual & Distributor: Kebutuhan & Estimasi Volume Geotextile Non-Woven di Jawa Timur & Surabaya"
 seoTitle: "Hitung Kebutuhan Geotextile Non-Woven Jawa Timur & Surabaya - Geoprima Nusantara"
 description: "Panduan praktis menghitung luas, jumlah roll/unit, dan toleransi overlap Geotextile Non-Woven (4 m × 100 m (400 m²/roll)) untuk proyek di Jawa Timur & Surabaya."
 publishDate: "2026-12-10"

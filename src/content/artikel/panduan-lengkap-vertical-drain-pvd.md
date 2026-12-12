@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap PVD & PHD: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Supplier & Jual PVD & PHD: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan PVD & PHD: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis PVD & PHD (Prefabricated Vertical & Horizontal Drain) (PVD Lebar 100 mm • PHD Lebar 100–200 mm), keunggulan material Core PP Bergelombang + Filter Jacket Geotextile Non-Woven, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

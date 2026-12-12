@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap Tangki Air GFS: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Supplier & Jual Tangki Air GFS: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan Tangki Air GFS: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis Tangki Air GFS (Glass-Fused-to-Steel Tank) (200 m³ – 10.000 m³ • Lapisan Kaca Enamel Anti-Korosi), keunggulan material Baja Karbon Tinggi Berlapis Kaca (Glass-Fused-to-Steel) + Sealant Industri, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-10"

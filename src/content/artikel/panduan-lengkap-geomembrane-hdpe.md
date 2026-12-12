@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap Geomembrane HDPE: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Jual & Jasa Pasang Geomembrane HDPE: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan Geomembrane HDPE: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis Geomembrane HDPE (Smooth & Textured) (0,3 mm – 3,0 mm), keunggulan material High-Density Polyethylene (HDPE) Murni + Carbon Black UV 2–3%, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

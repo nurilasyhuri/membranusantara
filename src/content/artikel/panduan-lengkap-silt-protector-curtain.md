@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap Silt Protector / Curtain: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Supplier & Jual Silt Protector / Curtain: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan Silt Protector / Curtain: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis Silt Protector / Silt Curtain (Tirai Pembatas Lumpur) (Efektivitas 45% – 95% • Panjang Custom), keunggulan material Woven Geotextile + PP Strap + Pelampung Polistirena Lapis PVC, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

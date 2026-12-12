@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap Geomat & Jaring Kawat: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Supplier & Jual Geomat & Jaring Kawat: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan Geomat & Jaring Kawat: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis Geomat & Jaring Kawat (Erosion Protection) (Geomat 3D (EM2–EM5) + Jaring Kawat Galvanis), keunggulan material Polimer HDPE/PP 3D Geomat + Opsi Hexagonal Galvanized Wire Mesh, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

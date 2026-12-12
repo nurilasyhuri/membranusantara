@@ -1,5 +1,5 @@
 ---
-title: "Cara Menghitung Kebutuhan & Estimasi Volume Geocomposite di Jawa Timur & Surabaya"
+title: "Supplier & Jual: Kebutuhan & Estimasi Volume Geocomposite di Jawa Timur & Surabaya"
 seoTitle: "Hitung Kebutuhan Geocomposite Jawa Timur & Surabaya - Geoprima Nusantara"
 description: "Panduan praktis menghitung luas, jumlah roll/unit, dan toleransi overlap Geocomposite (4 m / 5 m × 100 m) untuk proyek di Jawa Timur & Surabaya."
 publishDate: "2026-12-11"

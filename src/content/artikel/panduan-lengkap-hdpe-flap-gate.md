@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap HDPE Flap Gate: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Jual & Jasa Pasang HDPE Flap Gate: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan HDPE Flap Gate: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis HDPE Flap Gate (Pintu Air Otomatis Anti-Banjir) (Diameter 300 mm – 2.000+ mm), keunggulan material High-Density Polyethylene (HDPE) UV Stabilized & Anti-Korosi, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

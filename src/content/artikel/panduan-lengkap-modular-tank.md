@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap Modular Tank: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Supplier & Jual Modular Tank: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan Modular Tank: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis Modular Tank (Sumur & Tangki Resapan Bawah Tanah) (Void Ratio > 95% • Tahan Beban Kendaraan), keunggulan material Polypropylene (PP) High-Strength Modular Crates, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

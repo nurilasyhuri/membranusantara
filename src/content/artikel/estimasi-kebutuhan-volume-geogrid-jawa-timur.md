@@ -1,5 +1,5 @@
 ---
-title: "Cara Menghitung Kebutuhan & Estimasi Volume Geogrid di Jawa Timur & Surabaya"
+title: "Supplier & Jual: Kebutuhan & Estimasi Volume Geogrid di Jawa Timur & Surabaya"
 seoTitle: "Hitung Kebutuhan Geogrid Jawa Timur & Surabaya - Geoprima Nusantara"
 description: "Panduan praktis menghitung luas, jumlah roll/unit, dan toleransi overlap Geogrid (3,95 m × 50 m) untuk proyek di Jawa Timur & Surabaya."
 publishDate: "2026-12-11"

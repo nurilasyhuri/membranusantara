@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap Geocell HDPE: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Jual & Jasa Pasang Geocell HDPE: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan Geocell HDPE: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis Geocell HDPE (Honeycomb 3D) (Tinggi 75 / 100 / 150 / 200 mm), keunggulan material HDPE Smooth / Textured Strip Ultrasonic Welded, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

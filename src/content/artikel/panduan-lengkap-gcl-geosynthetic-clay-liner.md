@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap GCL (Clay Liner): Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Jual & Jasa Pasang GCL (Clay Liner): Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan GCL (Clay Liner): Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis GCL (Geosynthetic Clay Liner) (3.500 – 5.000 gsm Bentonite), keunggulan material Sodium Bentonite + Non-Woven & Woven Geotextile Needle-Punched (Opsi PE Coating), pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap Geobag / Geocontainer: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Supplier & Jual Geobag / Geocontainer: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan Geobag / Geocontainer: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis Geobag / Geocontainer (400 – 600+ gsm), keunggulan material Geotextile Non-Woven / Woven Jahit Ganda UV Stabilized, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

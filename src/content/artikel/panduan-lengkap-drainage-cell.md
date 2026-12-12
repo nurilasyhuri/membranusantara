@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap Drainage Cell: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Supplier & Jual Drainage Cell: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan Drainage Cell: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis Drainage Cell (Sub-Surface Drain) (Tebal 20 mm / 30 mm / 50 mm), keunggulan material Polypropylene (PP) High Compressive Strength Interlocking, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

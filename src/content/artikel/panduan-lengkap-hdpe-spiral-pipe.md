@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap HDPE Spiral Pipe: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Jual & Jasa Pasang HDPE Spiral Pipe: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan HDPE Spiral Pipe: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis HDPE Spiral Pipe (Pipa Berprofil Spiral Diameter Besar) (Diameter 296 mm – 3.000 mm), keunggulan material HDPE + Profil Spiral Polypropylene (PP) dengan Kawat Fusi Listrik, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"

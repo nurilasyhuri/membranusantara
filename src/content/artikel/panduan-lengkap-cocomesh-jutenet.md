@@ -1,5 +1,5 @@
 ---
-title: "Panduan Lengkap Cocomesh & Jutenet: Spesifikasi, Fungsi & Aplikasi Proyek"
+title: "Supplier & Jual Cocomesh & Jutenet: Spesifikasi, Fungsi & Aplikasi Proyek"
 seoTitle: "Panduan Cocomesh & Jutenet: Spesifikasi & Aplikasi - Geoprima Nusantara"
 description: "Pelajari spesifikasi teknis Cocomesh & Jutenet (Jaring Sabut Kelapa & Serat Alami) (400 – 900 gsm • Mesh 2×2 / 3×3 cm), keunggulan material 100% Serat Sabut Kelapa (Coir) / Serat Rami Alami (Jute) Biodegradable, pilihan varian, serta panduan pemakaian lapangan."
 publishDate: "2026-12-09"
