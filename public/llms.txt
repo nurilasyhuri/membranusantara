@@ -45,3 +45,4 @@ Geoprima Nusantara melayani pengadaan roll material geosintetik, tangki air baja
 - Tangki Air Baja ZAM (Bolted Steel Tank + PVC Liner): https://geoprimanusantara.com/produk/tangki-baja-zam/
 - Tangki Air GFS (Glass-Fused-to-Steel Tank): https://geoprimanusantara.com/produk/tangki-air-gfs/
 - Tangki Air Baja FBE (Fusion Bonded Epoxy Tank): https://geoprimanusantara.com/produk/tangki-baja-fbe/
+- Sitemap Lengkap (28 Produk + 28 Artikel Pilar): https://geoprimanusantara.com/sitemap-index.xml

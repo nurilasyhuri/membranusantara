@@ -1,7 +1,7 @@
 ---
 title: "Supplier & Jual Tangki Air Baja ZAM: Spesifikasi, Fungsi & Aplikasi Proyek"
-seoTitle: "Panduan Tangki Air Baja ZAM: Spesifikasi & Aplikasi - Geoprima Nusantara"
-description: "Pelajari spesifikasi teknis Tangki Air Baja ZAM (Bolted Steel Tank + PVC Liner) (10 m³ – 5.000+ m³ • Baja ZAM + PVC Liner Food-Grade), keunggulan material Baja ZAM (Zinc-Aluminium-Magnesium) Tahan Korosi + PVC Liner Food-Grade, pilihan varian, serta panduan pemakaian lapangan."
+seoTitle: "Jual Tangki Air Baja ZAM: Spesifikasi & Aplikasi - Geoprima Nusantara"
+description: "Pelajari spesifikasi teknis Tangki Air Baja ZAM (Bolted Steel Tank + PVC Liner) (10 m³ – 5.000+ m³ • Baja ZAM + PVC Liner Food-Grade), keunggulan."
 publishDate: "2026-12-10"
 author: "Tim Teknik Geoprima Nusantara"
 category: "Tangki Air Industri"

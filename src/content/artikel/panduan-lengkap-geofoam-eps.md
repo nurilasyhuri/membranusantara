@@ -1,7 +1,7 @@
 ---
 title: "Supplier & Jual Geofoam (EPS): Spesifikasi, Fungsi & Aplikasi Proyek"
-seoTitle: "Panduan Geofoam (EPS): Spesifikasi & Aplikasi - Geoprima Nusantara"
-description: "Pelajari spesifikasi teknis Geofoam (EPS Lightweight Fill Block) (Density 10 – 45 kg/m³), keunggulan material High-Density Expanded Polystyrene (EPS) Geofoam, pilihan varian, serta panduan pemakaian lapangan."
+seoTitle: "Jual Geofoam (EPS): Spesifikasi & Aplikasi - Geoprima Nusantara"
+description: "Pelajari spesifikasi teknis Geofoam (EPS Lightweight Fill Block) (Density 10 – 45 kg/m³), keunggulan material High-Density Expanded Polystyrene (EPS)."
 publishDate: "2026-12-09"
 author: "Tim Teknik Geoprima Nusantara"
 category: "Perkuatan Tanah"

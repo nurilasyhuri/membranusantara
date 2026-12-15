@@ -1,7 +1,7 @@
 ---
 title: "Jual & Jasa Pasang HDPE Corrugated Pipe: Spesifikasi, Fungsi & Aplikasi Proyek"
-seoTitle: "Panduan HDPE Corrugated Pipe: Spesifikasi & Aplikasi - Geoprima Nusantara"
-description: "Pelajari spesifikasi teknis HDPE Corrugated Pipe (Pipa Bergelombang Dinding Ganda) (Diameter 24 mm – 600 mm (SN4 / SN8)), keunggulan material High-Density Polyethylene (HDPE) Double-Wall Corrugated, pilihan varian, serta panduan pemakaian lapangan."
+seoTitle: "Jual HDPE Corrugated Pipe: Spesifikasi & Aplikasi - Geoprima Nusantara"
+description: "Pelajari spesifikasi teknis HDPE Corrugated Pipe (Pipa Bergelombang Dinding Ganda) (Diameter 24 mm – 600 mm (SN4 / SN8)), keunggulan material."
 publishDate: "2026-12-09"
 author: "Tim Teknik Geoprima Nusantara"
 category: "Pipa & Pengendali Air"

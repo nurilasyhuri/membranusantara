@@ -1,7 +1,7 @@
 ---
 title: "Supplier & Jual Geogrid: Spesifikasi, Fungsi & Aplikasi Proyek"
-seoTitle: "Panduan Geogrid: Spesifikasi & Aplikasi - Geoprima Nusantara"
-description: "Pelajari spesifikasi teknis Geogrid (Biaxial & Uniaxial) (20 – 150+ kN/m (PET / PP / HDPE)), keunggulan material Polyester (PET) PVC-Coated / Polypropylene (PP) / HDPE, pilihan varian, serta panduan pemakaian lapangan."
+seoTitle: "Jual Geogrid: Spesifikasi & Aplikasi - Geoprima Nusantara"
+description: "Pelajari spesifikasi teknis Geogrid (Biaxial & Uniaxial) (20 – 150+ kN/m (PET / PP / HDPE)), keunggulan material Polyester (PET) PVC-Coated /."
 publishDate: "2026-12-09"
 author: "Tim Teknik Geoprima Nusantara"
 category: "Perkuatan Tanah"

@@ -1,7 +1,7 @@
 ---
 title: "Supplier & Jual Geocomposite: Spesifikasi, Fungsi & Aplikasi Proyek"
-seoTitle: "Panduan Geocomposite: Spesifikasi & Aplikasi - Geoprima Nusantara"
-description: "Pelajari spesifikasi teknis Geocomposite (Non-Woven + PET Yarn) (50 – 200+ kN/m (2 Arah)), keunggulan material Polypropylene (PP) Needle-Punched + Jahitan Benang Polyester (PET) Mutu Tinggi, pilihan varian, serta panduan pemakaian lapangan."
+seoTitle: "Jual Geocomposite: Spesifikasi & Aplikasi - Geoprima Nusantara"
+description: "Pelajari spesifikasi teknis Geocomposite (Non-Woven + PET Yarn) (50 – 200+ kN/m (2 Arah)), keunggulan material Polypropylene (PP) Needle-Punched +."
 publishDate: "2026-12-09"
 author: "Tim Teknik Geoprima Nusantara"
 category: "Separasi & Filtrasi"

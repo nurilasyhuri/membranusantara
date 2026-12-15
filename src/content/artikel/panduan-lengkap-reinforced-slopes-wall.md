@@ -1,7 +1,7 @@
 ---
 title: "Supplier & Jual Reinforced Slopes Wall: Spesifikasi, Fungsi & Aplikasi Proyek"
-seoTitle: "Panduan Reinforced Slopes Wall: Spesifikasi & Aplikasi - Geoprima Nusantara"
-description: "Pelajari spesifikasi teknis Reinforced Slopes Wall (Perkuatan Lereng Curam s/d 80°) (Kemiringan hingga 80° • Frame Galvanized), keunggulan material Geocomposite / Geogrid + Frame Galvanized Wiremesh + Facing Geotextile, pilihan varian, serta panduan pemakaian lapangan."
+seoTitle: "Jual Reinforced Slopes Wall: Spesifikasi & Aplikasi - Geoprima Nusantara"
+description: "Pelajari spesifikasi teknis Reinforced Slopes Wall (Perkuatan Lereng Curam s/d 80°) (Kemiringan hingga 80° • Frame Galvanized), keunggulan material."
 publishDate: "2026-12-09"
 author: "Tim Teknik Geoprima Nusantara"
 category: "Perkuatan Tanah"

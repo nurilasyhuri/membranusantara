@@ -1,7 +1,7 @@
 ---
 title: "Jual & Distributor Geotextile Tube: Spesifikasi, Fungsi & Aplikasi Proyek"
-seoTitle: "Panduan Geotextile Tube: Spesifikasi & Aplikasi - Geoprima Nusantara"
-description: "Pelajari spesifikasi teknis Geotextile Tube (Geotube Pemecah Gelombang) (Panjang 15 – 25 m • Diameter Custom), keunggulan material High-Strength Woven / Non-Woven Geotextile UV Stabilized, pilihan varian, serta panduan pemakaian lapangan."
+seoTitle: "Jual Geotextile Tube: Spesifikasi & Aplikasi - Geoprima Nusantara"
+description: "Pelajari spesifikasi teknis Geotextile Tube (Geotube Pemecah Gelombang) (Panjang 15 – 25 m • Diameter Custom), keunggulan material High-Strength Woven."
 publishDate: "2026-12-09"
 author: "Tim Teknik Geoprima Nusantara"
 category: "Perkuatan Tanah"

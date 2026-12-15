@@ -1,7 +1,7 @@
 ---
 title: "Supplier & Jual Geonet: Spesifikasi, Fungsi & Aplikasi Proyek"
-seoTitle: "Panduan Geonet: Spesifikasi & Aplikasi - Geoprima Nusantara"
-description: "Pelajari spesifikasi teknis Geonet (HDPE Drainage Mesh 2 & 3 Layer) (2 Layer / 3 Layer • Tahan Beban 500 kPa), keunggulan material HDPE Drainage Mesh Core + Opsi Laminasi 1–2 Lapis Geotextile Non-Woven, pilihan varian, serta panduan pemakaian lapangan."
+seoTitle: "Jual Geonet: Spesifikasi & Aplikasi - Geoprima Nusantara"
+description: "Pelajari spesifikasi teknis Geonet (HDPE Drainage Mesh 2 & 3 Layer) (2 Layer / 3 Layer • Tahan Beban 500 kPa), keunggulan material HDPE Drainage Mesh."
 publishDate: "2026-12-09"
 author: "Tim Teknik Geoprima Nusantara"
 category: "Drainase"

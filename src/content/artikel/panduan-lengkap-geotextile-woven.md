@@ -1,7 +1,7 @@
 ---
 title: "Jual & Distributor Geotextile Woven: Spesifikasi, Fungsi & Aplikasi Proyek"
-seoTitle: "Panduan Geotextile Woven: Spesifikasi & Aplikasi - Geoprima Nusantara"
-description: "Pelajari spesifikasi teknis Geotextile Woven (PP / PET) (150–300 gsm • 30–1.000 kN/m), keunggulan material Polypropylene (PP) Slit-Film / Polyester (PET) Teranyam UV Stabilized, pilihan varian, serta panduan pemakaian lapangan."
+seoTitle: "Jual Geotextile Woven: Spesifikasi & Aplikasi - Geoprima Nusantara"
+description: "Pelajari spesifikasi teknis Geotextile Woven (PP / PET) (150–300 gsm • 30–1.000 kN/m), keunggulan material Polypropylene (PP) Slit-Film / Polyester."
 publishDate: "2026-12-09"
 author: "Tim Teknik Geoprima Nusantara"
 category: "Perkuatan Tanah"

@@ -1,7 +1,7 @@
 ---
 title: "Supplier & Jual Drainage Sheet: Spesifikasi, Fungsi & Aplikasi Proyek"
-seoTitle: "Panduan Drainage Sheet: Spesifikasi & Aplikasi - Geoprima Nusantara"
-description: "Pelajari spesifikasi teknis Drainage Sheet (Dimpled HDPE Membrane) (Tinggi Dimple 8 mm / 10 mm / 20 mm), keunggulan material High-Strength HDPE Profil 3D Dimpled (Opsi Laminasi Non-Woven), pilihan varian, serta panduan pemakaian lapangan."
+seoTitle: "Jual Drainage Sheet: Spesifikasi & Aplikasi - Geoprima Nusantara"
+description: "Pelajari spesifikasi teknis Drainage Sheet (Dimpled HDPE Membrane) (Tinggi Dimple 8 mm / 10 mm / 20 mm), keunggulan material High-Strength HDPE Profil."
 publishDate: "2026-12-09"
 author: "Tim Teknik Geoprima Nusantara"
 category: "Drainase"
