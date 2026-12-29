@@ -144,7 +144,7 @@ export function getArticleSchema(article: {
       name: SITE.name,
       logo: {
         '@type': 'ImageObject',
-        url: abs('/favicon.svg'),
+        url: abs('/icon-512.png'),
       },
     },
     mainEntityOfPage: {
